@@ -6,13 +6,13 @@ We model a heterogeneous pool of $N$ workers. Worker $i$ has compute rate $r_i$ 
 second), $s_i$ service slots, one-way link latency $\ell_i$, and link bandwidth $b_i$. A request
 $q$ is characterized by its arrival time $a_q$, context length $c_q$, and generated length $g_q$.
 Its compute work is
-\begin{equation}
+\begin{equation}\small
   w_q \;=\; \alpha\, c_q + \beta\, g_q ,
   \label{eq:work}
 \end{equation}
 with $\alpha=1$ and $\beta=4$ (prefill and decode cost per token differ; these coefficients are
 engineering estimates, see \S\ref{sec:threats}). Its network payload is
-\begin{equation}
+\begin{equation}\small
   \text{in}_q = \kappa_c\, c_q, \qquad \text{out}_q = \kappa_g\, g_q ,
   \label{eq:bytes}
 \end{equation}
@@ -23,19 +23,19 @@ Everything else is held fixed, so the two regimes isolate the effect of network 
 
 Serving a request on worker $i$ consumes one of its $s_i$ slots for $w_q/r_i$ seconds, and
 requires two one-way transfers:
-\begin{equation}
+\begin{equation}\small
   t^{\text{in}}_{q,i} = \ell_i + \frac{\text{in}_q}{b_i}, \qquad
   t^{\text{out}}_{q,i} = \ell_i + \frac{\text{out}_q}{b_i}.
   \label{eq:net}
 \end{equation}
 Two \emph{queues} therefore delay a request: the compute queue, whose drain time we estimate as
-\begin{equation}
+\begin{equation}\small
   \text{backlog}_i = \frac{\sum_{q \in \text{unfinished}(i)} \tilde w_q}{r_i\, s_i},
   \label{eq:backlog}
 \end{equation}
 where $\tilde w_q$ is a request's full work (an upper-bound estimate, as in-flight requests are
 charged their entire work), and the \emph{link} queue, whose drain time is
-\begin{equation}
+\begin{equation}\small
   \text{drain}_i = \frac{\sum_{q \in \text{in-flight on } i} \text{bytes}_q}{b_i}.
   \label{eq:drain}
 \end{equation}
@@ -45,13 +45,13 @@ network-blind router uses only the first.
 
 \subsection{Two channels of observable state, and three distortions}
 The scheduler never sees the true state. Its policy receives an \emph{observation}
-\begin{equation}
+\begin{equation}\small
   \mathcal{O}(t) = \big\{\, \mathbf{v}_i(t),\; t^{\text{obs}}_q,\; t^{\text{obs}}_n \,\big\}_{i=1..N},
 \end{equation}
 where $\mathbf{v}_i$ is the view of worker $i$ (pending work, link bytes, latency, bandwidth),
 $t^{\text{obs}}_q$ is when the \emph{queue} fields were sampled and $t^{\text{obs}}_n$ when the
 \emph{link} fields were sampled. We call
-\begin{equation}
+\begin{equation}\small
   \text{age}_q = t - t^{\text{obs}}_q, \qquad \text{age}_n = t - t^{\text{obs}}_n
 \end{equation}
 the queue age and link age. Keeping them separate is not cosmetic: they are the two quantities
@@ -79,7 +79,7 @@ Our primary metric is the $95$th percentile of end-to-end sojourn time (arrival 
 which is the metric operators of a tail-sensitive service care about. We additionally report
 \emph{network share}, the fraction of a request's end-to-end time spent moving bytes, because it
 is the natural scale of the benefit, and an SLO miss rate with a \emph{relative} deadline
-\begin{equation}
+\begin{equation}\small
   d_q = m \cdot \min_i \big( t^{\text{in}}_{q,i} + w_q/r_i + t^{\text{out}}_{q,i} \big),
   \qquad m = 3,
   \label{eq:slo}
@@ -92,7 +92,7 @@ best possible worker with an empty queue. A fixed absolute deadline saturates (m
 \label{sec:policies}
 All policies score candidate workers and pick the minimum, breaking ties by worker id, so they
 differ only in the score:
-\begin{align}
+\begin{align}\small
   \text{LeastQueue:} \quad & \text{score}_i = \text{pending}_i, \label{eq:lq}\\
   \text{LeastLoad:}  \quad & \text{score}_i = \text{backlog}_i, \label{eq:ll}\\
   \text{NetworkAware:} \quad & \text{score}_i = \text{backlog}_i + \big(t^{\text{in}}_i + t^{\text{out}}_i\big), \label{eq:na1}\\
@@ -108,7 +108,7 @@ stale state. A crucial property we enforce: setting the network weight to zero m
 \label{sec:alignment}
 Whether the link term carries information depends on how the two rankings of workers---by compute
 capacity and by bandwidth---relate. We quantify this with
-\begin{equation}
+\begin{equation}\small
   \rho \;=\; \mathrm{Spearman}\big(\{r_i\},\; \{b_i\}\big) \in [-1, 1],
   \label{eq:alignment}
 \end{equation}
@@ -131,7 +131,7 @@ observed network state. All of them keep the compute term \eqref{eq:backlog} int
 design that also weakened the queue term failed catastrophically, sending every request to a
 ``fat link, slow compute'' worker and inflating p95 by $9\times$---and only scale the network
 term. They differ in \emph{what} they discount:
-\begin{align}
+\begin{align}\small
   \text{hard:} \quad & w = \mathbf{1}[\text{age}_q \le \tau_q]\cdot\mathbf{1}[\text{age}_n \le \tau_n], \label{eq:hard}\\
   \text{linear:} \quad & w = \mathrm{clamp}\!\left(1-\tfrac{\text{age}_q}{\tau_q}\right)\mathrm{clamp}\!\left(1-\tfrac{\text{age}_n}{\tau_n}\right), \label{eq:linear}\\
   \text{term-split:} \quad & \text{score}_i = \text{backlog}_i + w_q\big(w_{\text{dyn}}\text{drain}_i + \textstyle\sum t\big), \label{eq:split}\\

@@ -97,7 +97,7 @@ def make_figure(pts: pd.DataFrame, gate: pd.DataFrame, out: Path,
     ax2.set_ylabel(r"$\Delta$p95 (%)", fontsize=FS_LAB)
     ax2.set_yticks([-5, 0, 5])
     ax2.set_title("(b) zoom on the harmful band", fontsize=FS_NOTE, loc="left", pad=3)
-    ax2.text(0.97, 0.93, "harmful: up to +3.3%", transform=ax2.transAxes,
+    ax2.text(0.97, 0.93, "harmful: up to +3.8%", transform=ax2.transAxes,
              fontsize=FS_NOTE, color="#444444", ha="right", va="top")
     _tidy(ax2)
 

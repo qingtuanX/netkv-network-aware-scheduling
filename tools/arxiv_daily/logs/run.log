@@ -537,3 +537,552 @@ RuntimeError: 抓取失败，已重试 2 次：HTTP Error 429: Unknown Error
 [2026-10-28 14:23:55] 大模型处理 20/20 篇，用时 13.5s
 [2026-10-28 14:23:56] 微信推送已入队：[wxpush] 已排队：C:\Users\qiafe\.dsh\wxbridge\outbox\1793168636018-ec82aea4.json
 [2026-10-28 14:23:58] 完成：新增 200 篇 → E:\代码项目文件\论文\tools\arxiv_daily\briefs\2026-10-28.md
+[2026-10-30 14:13:05] 会场 EuroSys（CCF A）：返回 20 条，采用 16 条
+[2026-10-30 14:13:15] 会场 ASPLOS（CCF A）：返回 20 条，采用 16 条
+[2026-10-30 14:13:25] 会场 SC（CCF A）：返回 20 条，采用 16 条
+[2026-10-30 14:13:35] 会场 IEEE TPDS（CCF A · SCI 2区）：返回 20 条，采用 19 条
+[2026-10-30 14:13:41] 期刊/会议合计 102 条（只含 CCF B 及以上）
+[2026-10-30 14:13:45] 精品候选（LLM inference serving）：300 条
+[2026-10-30 14:13:51] 精品候选（KV cache management）：191 条
+[2026-10-30 14:15:47] 精品文章查询失败（GPU cluster scheduling）：The read operation timed out
+[2026-10-30 14:15:50] 新增 343 篇，跳过看过的 102 篇
+[2026-10-30 14:16:07] 大模型处理 20/20 篇，用时 15.2s
+[2026-10-30 14:16:07] 微信推送已入队：[wxpush] 已排队：C:\Users\qiafe\.dsh\wxbridge\outbox\1793340967212-ef91a6fb.json
+[2026-10-30 14:16:09] 完成：新增 224 篇 → E:\代码项目文件\论文\tools\arxiv_daily\briefs\2026-10-30.md
+[2026-10-31 08:10:03] 开始：窗口 2026-10-29 18:10 → 2026-10-31 00:10（UTC）
+[2026-10-31 08:10:03] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202610291810 TO 202610310010]
+[2026-10-31 08:10:04] API 命中 0 条（本次最多取 1200 条）
+[2026-10-31 08:10:04] API 返回 0 条，改用 RSS 当日公告兜底
+[2026-10-31 08:10:05] RSS cs.CL：108 条（只取 announce_type=new）
+[2026-10-31 08:10:08] RSS cs.LG：213 条（只取 announce_type=new）
+[2026-10-31 08:10:11] RSS cs.AI：158 条（只取 announce_type=new）
+[2026-10-31 08:10:15] arXiv 解析出 479 篇
+[2026-10-31 08:10:20] 会场 OSDI（CCF A）：返回 20 条，采用 17 条
+[2026-10-31 08:10:31] 会场 SOSP（CCF A）：返回 20 条，采用 12 条
+[2026-10-31 08:10:39] Semantic Scholar 限流（NSDI），6s 后重试
+[2026-10-31 08:10:48] Semantic Scholar 限流（NSDI），12s 后重试
+[2026-10-31 08:11:06] 会场 SIGCOMM（CCF A）：返回 20 条，采用 18 条
+[2026-10-31 08:11:17] 会场 EuroSys（CCF A）：返回 20 条，采用 16 条
+[2026-10-31 08:11:28] 会场 ASPLOS（CCF A）：返回 20 条，采用 16 条
+[2026-10-31 08:11:39] 会场 SC（CCF A）：返回 20 条，采用 16 条
+[2026-10-31 08:11:51] 会场 IEEE TPDS（CCF A · SCI 2区）：返回 20 条，采用 19 条
+[2026-10-31 08:11:57] 期刊/会议合计 114 条（只含 CCF B 及以上）
+[2026-10-31 08:12:55] 精品候选（KV cache management）：191 条
+[2026-10-31 08:14:33] 精品文章查询失败（GPU cluster scheduling）：The read operation timed out
+[2026-10-31 08:14:36] 新增 258 篇，跳过看过的 335 篇
+[2026-10-31 08:14:50] 大模型处理 20/20 篇，用时 12.7s
+[2026-10-31 08:14:50] 微信推送已入队：[wxpush] 已排队：C:\Users\qiafe\.dsh\wxbridge\outbox\1793405690259-89921a34.json
+[2026-10-31 08:14:52] 完成：新增 200 篇 → E:\代码项目文件\论文\tools\arxiv_daily\briefs\2026-10-31.md
+[2026-10-31 09:10:01] 开始：窗口 2026-10-29 19:10 → 2026-10-31 01:10（UTC）
+[2026-10-31 09:10:01] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202610291910 TO 202610310110]
+[2026-10-31 09:10:02] API 命中 0 条（本次最多取 1200 条）
+[2026-10-31 09:10:02] API 返回 0 条，改用 RSS 当日公告兜底
+[2026-10-31 09:10:03] RSS cs.CL：108 条（只取 announce_type=new）
+[2026-10-31 09:10:06] RSS cs.LG：213 条（只取 announce_type=new）
+[2026-10-31 09:10:09] RSS cs.AI：158 条（只取 announce_type=new）
+[2026-10-31 09:10:12] arXiv 解析出 479 篇
+[2026-10-31 09:10:23] 会场 OSDI（CCF A）：返回 20 条，采用 17 条
+[2026-10-31 09:10:35] 会场 SOSP（CCF A）：返回 20 条，采用 12 条
+[2026-10-31 09:10:49] 会场 NSDI（CCF A）：返回 20 条，采用 19 条
+[2026-10-31 09:10:58] Semantic Scholar 限流（SIGCOMM），6s 后重试
+[2026-10-31 09:12:32] 会场 SIGCOMM 抓取失败：The read operation timed out
+[2026-10-31 09:12:45] 会场 EuroSys（CCF A）：返回 20 条，采用 16 条
+[2026-10-31 09:13:53] 会场 ASPLOS 抓取失败：<urlopen error _ssl.c:993: The handshake operation timed out>
+[2026-10-31 09:14:55] 会场 SC 抓取失败：<urlopen error _ssl.c:993: The handshake operation timed out>
+[2026-10-31 09:15:17] 会场 IEEE TPDS（CCF A · SCI 2区）：返回 20 条，采用 19 条
+[2026-10-31 09:15:23] 期刊/会议合计 83 条（只含 CCF B 及以上）
+[2026-10-31 09:16:33] 精品候选（LLM inference serving）：300 条
+[2026-10-31 09:16:53] 精品候选（KV cache management）：191 条
+[2026-10-31 09:16:59] 精品候选（GPU cluster scheduling）：269 条
+[2026-10-31 09:17:02] 新增 0 篇，跳过看过的 562 篇
+[2026-10-31 09:17:02] 本期无新增，当天日报已存在，保持原文件不动（--force 可覆盖成空日报）
+[2026-10-31 12:40:01] 开始：窗口 2026-10-29 22:40 → 2026-10-31 04:40（UTC）
+[2026-10-31 12:40:02] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202610292240 TO 202610310440]
+[2026-10-31 12:40:04] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，9.1s 后重试（第 1/2 次）
+[2026-10-31 12:40:15] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，16.8s 后重试（第 2/2 次）
+[2026-10-31 12:40:32] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-10-31 12:40:34] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.3s 后重试（第 1/2 次）
+[2026-10-31 12:40:38] RSS cs.CL：0 条（只取 announce_type=new）
+[2026-10-31 12:40:41] RSS cs.LG：0 条（只取 announce_type=new）
+[2026-10-31 12:40:44] RSS cs.AI：158 条（只取 announce_type=new）
+[2026-10-31 12:40:47] arXiv 解析出 158 篇
+[2026-10-31 12:40:50] 会场 OSDI（CCF A）：返回 20 条，采用 17 条
+[2026-10-31 12:40:57] 会场 SOSP（CCF A）：返回 20 条，采用 12 条
+[2026-10-31 12:41:05] 会场 NSDI（CCF A）：返回 20 条，采用 19 条
+[2026-10-31 12:41:12] 会场 SIGCOMM（CCF A）：返回 20 条，采用 18 条
+[2026-10-31 12:41:20] 会场 EuroSys（CCF A）：返回 20 条，采用 16 条
+[2026-10-31 12:41:28] 会场 ASPLOS（CCF A）：返回 20 条，采用 16 条
+[2026-10-31 12:41:34] Semantic Scholar 限流（SC），6s 后重试
+[2026-10-31 12:41:42] 会场 SC（CCF A）：返回 20 条，采用 16 条
+[2026-10-31 12:41:54] 会场 IEEE TPDS（CCF A · SCI 2区）：返回 20 条，采用 19 条
+[2026-10-31 12:42:00] 期刊/会议合计 133 条（只含 CCF B 及以上）
+[2026-10-31 12:42:18] 精品候选（LLM inference serving）：300 条
+[2026-10-31 12:42:23] 精品候选（KV cache management）：191 条
+[2026-10-31 12:42:29] 精品候选（GPU cluster scheduling）：269 条
+[2026-10-31 12:42:33] 新增 0 篇，跳过看过的 291 篇
+[2026-10-31 12:42:33] 本期无新增，当天日报已存在，保持原文件不动（--force 可覆盖成空日报）
+[2026-10-31 14:10:02] 开始：窗口 2026-10-30 00:10 → 2026-10-31 06:10（UTC）
+[2026-10-31 14:10:02] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202610300010 TO 202610310610]
+[2026-10-31 14:10:04] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，8.3s 后重试（第 1/2 次）
+[2026-10-31 14:10:14] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，16.8s 后重试（第 2/2 次）
+[2026-10-31 14:10:31] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-10-31 14:10:33] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.4s 后重试（第 1/2 次）
+[2026-10-31 14:10:39] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.8s 后重试（第 2/2 次）
+[2026-10-31 14:10:46] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-10-31 14:10:48] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.7s 后重试（第 1/2 次）
+[2026-10-31 14:10:54] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.8s 后重试（第 2/2 次）
+[2026-10-31 14:11:00] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-10-31 14:11:03] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，4.3s 后重试（第 1/2 次）
+[2026-10-31 14:11:09] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.1s 后重试（第 2/2 次）
+[2026-10-31 14:11:16] RSS cs.AI 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-10-31 14:11:16] 运行失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-10-31 14:11:16] Traceback (most recent call last):
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1293, in main
+    return run(args)
+           ^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1140, in run
+    papers, total = fetch_window(cfg, start, end, max_results)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 228, in fetch_window
+    root = ET.fromstring(http_get(url, attempts=2, backoff=8.0))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 146, in http_get
+    raise RuntimeError("抓取失败，已重试 %d 次：%s" % (attempts, last_error))
+RuntimeError: 抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+
+[2026-11-01 08:10:02] 开始：窗口 2026-10-30 18:10 → 2026-11-01 00:10（UTC）
+[2026-11-01 08:10:02] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202610301810 TO 202611010010]
+[2026-11-01 08:10:05] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，8.4s 后重试（第 1/2 次）
+[2026-11-01 08:10:15] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，17.3s 后重试（第 2/2 次）
+[2026-11-01 08:10:32] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-01 08:10:35] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.7s 后重试（第 1/2 次）
+[2026-11-01 08:10:41] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.2s 后重试（第 2/2 次）
+[2026-11-01 08:10:47] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 08:10:49] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，4.2s 后重试（第 1/2 次）
+[2026-11-01 08:10:55] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.5s 后重试（第 2/2 次）
+[2026-11-01 08:11:02] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 08:11:04] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.6s 后重试（第 1/2 次）
+[2026-11-01 08:11:10] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.4s 后重试（第 2/2 次）
+[2026-11-01 08:11:16] RSS cs.AI 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 08:11:16] 运行失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 08:11:16] Traceback (most recent call last):
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1293, in main
+    return run(args)
+           ^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1140, in run
+    papers, total = fetch_window(cfg, start, end, max_results)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 228, in fetch_window
+    root = ET.fromstring(http_get(url, attempts=2, backoff=8.0))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 146, in http_get
+    raise RuntimeError("抓取失败，已重试 %d 次：%s" % (attempts, last_error))
+RuntimeError: 抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+
+[2026-11-01 09:10:02] 开始：窗口 2026-10-30 19:10 → 2026-11-01 01:10（UTC）
+[2026-11-01 09:10:02] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202610301910 TO 202611010110]
+[2026-11-01 09:10:04] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，8.6s 后重试（第 1/2 次）
+[2026-11-01 09:10:15] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，16.5s 后重试（第 2/2 次）
+[2026-11-01 09:10:31] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-01 09:10:34] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.6s 后重试（第 1/2 次）
+[2026-11-01 09:10:40] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.5s 后重试（第 2/2 次）
+[2026-11-01 09:10:46] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 09:10:48] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，4.3s 后重试（第 1/2 次）
+[2026-11-01 09:10:55] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.4s 后重试（第 2/2 次）
+[2026-11-01 09:11:01] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 09:11:03] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.6s 后重试（第 1/2 次）
+[2026-11-01 09:11:09] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.7s 后重试（第 2/2 次）
+[2026-11-01 09:11:16] RSS cs.AI 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 09:11:16] 运行失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 09:11:16] Traceback (most recent call last):
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1293, in main
+    return run(args)
+           ^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1140, in run
+    papers, total = fetch_window(cfg, start, end, max_results)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 228, in fetch_window
+    root = ET.fromstring(http_get(url, attempts=2, backoff=8.0))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 146, in http_get
+    raise RuntimeError("抓取失败，已重试 %d 次：%s" % (attempts, last_error))
+RuntimeError: 抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+
+[2026-11-01 12:40:01] 开始：窗口 2026-10-30 22:40 → 2026-11-01 04:40（UTC）
+[2026-11-01 12:40:01] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202610302240 TO 202611010440]
+[2026-11-01 12:40:03] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，9.3s 后重试（第 1/2 次）
+[2026-11-01 12:40:15] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，16.7s 后重试（第 2/2 次）
+[2026-11-01 12:40:32] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-01 12:40:34] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.2s 后重试（第 1/2 次）
+[2026-11-01 12:40:40] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.4s 后重试（第 2/2 次）
+[2026-11-01 12:40:47] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 12:40:49] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.8s 后重试（第 1/2 次）
+[2026-11-01 12:40:55] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.2s 后重试（第 2/2 次）
+[2026-11-01 12:41:01] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 12:41:03] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，4.2s 后重试（第 1/2 次）
+[2026-11-01 12:41:10] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.0s 后重试（第 2/2 次）
+[2026-11-01 12:41:16] RSS cs.AI 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 12:41:16] 运行失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 12:41:16] Traceback (most recent call last):
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1293, in main
+    return run(args)
+           ^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1140, in run
+    papers, total = fetch_window(cfg, start, end, max_results)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 228, in fetch_window
+    root = ET.fromstring(http_get(url, attempts=2, backoff=8.0))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 146, in http_get
+    raise RuntimeError("抓取失败，已重试 %d 次：%s" % (attempts, last_error))
+RuntimeError: 抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+
+[2026-11-01 14:10:01] 开始：窗口 2026-10-31 00:10 → 2026-11-01 06:10（UTC）
+[2026-11-01 14:10:01] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202610310010 TO 202611010610]
+[2026-11-01 14:10:04] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，8.8s 后重试（第 1/2 次）
+[2026-11-01 14:10:14] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，17.3s 后重试（第 2/2 次）
+[2026-11-01 14:10:32] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-01 14:10:34] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.8s 后重试（第 1/2 次）
+[2026-11-01 14:10:40] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.3s 后重试（第 2/2 次）
+[2026-11-01 14:10:46] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 14:10:48] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.4s 后重试（第 1/2 次）
+[2026-11-01 14:10:54] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.3s 后重试（第 2/2 次）
+[2026-11-01 14:11:01] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 14:11:03] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，4.3s 后重试（第 1/2 次）
+[2026-11-01 14:11:10] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.4s 后重试（第 2/2 次）
+[2026-11-01 14:11:17] RSS cs.AI 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 14:11:17] 运行失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-01 14:11:17] Traceback (most recent call last):
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1293, in main
+    return run(args)
+           ^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1140, in run
+    papers, total = fetch_window(cfg, start, end, max_results)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 228, in fetch_window
+    root = ET.fromstring(http_get(url, attempts=2, backoff=8.0))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 146, in http_get
+    raise RuntimeError("抓取失败，已重试 %d 次：%s" % (attempts, last_error))
+RuntimeError: 抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+
+[2026-11-02 12:14:44] 开始：窗口 2026-10-31 22:14 → 2026-11-02 04:14（UTC）
+[2026-11-02 12:14:44] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202610312214 TO 202611020414]
+[2026-11-02 12:14:45] HTTP 429，8.3s 后重试（第 1/2 次）
+[2026-11-02 12:15:09] HTTP 429，16.2s 后重试（第 2/2 次）
+[2026-11-02 12:15:25] arXiv API 取不到（抓取失败，已重试 2 次：HTTP Error 429: Too Many Requests），改用 RSS 当日公告兜底
+[2026-11-02 12:15:28] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.2s 后重试（第 1/2 次）
+[2026-11-02 12:15:33] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.1s 后重试（第 2/2 次）
+[2026-11-02 12:15:39] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-02 12:15:41] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.9s 后重试（第 1/2 次）
+[2026-11-02 12:15:47] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.6s 后重试（第 2/2 次）
+[2026-11-02 12:15:54] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-02 12:15:56] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.2s 后重试（第 1/2 次）
+[2026-11-02 12:16:01] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.0s 后重试（第 2/2 次）
+[2026-11-02 12:16:08] RSS cs.AI 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-02 12:16:08] 运行失败：抓取失败，已重试 2 次：HTTP Error 429: Too Many Requests
+[2026-11-02 12:16:08] Traceback (most recent call last):
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1293, in main
+    return run(args)
+           ^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1140, in run
+    papers, total = fetch_window(cfg, start, end, max_results)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 228, in fetch_window
+    root = ET.fromstring(http_get(url, attempts=2, backoff=8.0))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 146, in http_get
+    raise RuntimeError("抓取失败，已重试 %d 次：%s" % (attempts, last_error))
+RuntimeError: 抓取失败，已重试 2 次：HTTP Error 429: Too Many Requests
+
+[2026-11-02 12:40:03] 开始：窗口 2026-10-31 22:40 → 2026-11-02 04:40（UTC）
+[2026-11-02 12:40:03] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202610312240 TO 202611020440]
+[2026-11-02 12:40:05] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，9.1s 后重试（第 1/2 次）
+[2026-11-02 12:40:16] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，17.1s 后重试（第 2/2 次）
+[2026-11-02 12:40:33] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-02 12:40:36] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.6s 后重试（第 1/2 次）
+[2026-11-02 12:40:42] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.0s 后重试（第 2/2 次）
+[2026-11-02 12:40:50] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-02 12:40:52] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，4.4s 后重试（第 1/2 次）
+[2026-11-02 12:40:58] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.5s 后重试（第 2/2 次）
+[2026-11-02 12:41:05] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-02 12:41:05] RSS cs.AI：0 条（只取 announce_type=new）
+[2026-11-02 12:41:09] 运行失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-02 12:41:09] Traceback (most recent call last):
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1293, in main
+    return run(args)
+           ^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1140, in run
+    papers, total = fetch_window(cfg, start, end, max_results)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 228, in fetch_window
+    root = ET.fromstring(http_get(url, attempts=2, backoff=8.0))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 146, in http_get
+    raise RuntimeError("抓取失败，已重试 %d 次：%s" % (attempts, last_error))
+RuntimeError: 抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+
+[2026-11-02 14:10:02] 开始：窗口 2026-11-01 00:10 → 2026-11-02 06:10（UTC）
+[2026-11-02 14:10:02] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202611010010 TO 202611020610]
+[2026-11-02 14:10:04] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，8.2s 后重试（第 1/2 次）
+[2026-11-02 14:10:14] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，16.7s 后重试（第 2/2 次）
+[2026-11-02 14:10:31] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-02 14:10:33] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.6s 后重试（第 1/2 次）
+[2026-11-02 14:10:39] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.5s 后重试（第 2/2 次）
+[2026-11-02 14:10:46] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-02 14:10:48] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.5s 后重试（第 1/2 次）
+[2026-11-02 14:10:53] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.5s 后重试（第 2/2 次）
+[2026-11-02 14:11:01] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-02 14:11:03] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.8s 后重试（第 1/2 次）
+[2026-11-02 14:11:09] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.4s 后重试（第 2/2 次）
+[2026-11-02 14:11:15] RSS cs.AI 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-02 14:11:15] 运行失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-02 14:11:15] Traceback (most recent call last):
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1293, in main
+    return run(args)
+           ^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1140, in run
+    papers, total = fetch_window(cfg, start, end, max_results)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 228, in fetch_window
+    root = ET.fromstring(http_get(url, attempts=2, backoff=8.0))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 146, in http_get
+    raise RuntimeError("抓取失败，已重试 %d 次：%s" % (attempts, last_error))
+RuntimeError: 抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+
+[2026-11-03 08:10:02] 开始：窗口 2026-11-01 18:10 → 2026-11-03 00:10（UTC）
+[2026-11-03 08:10:02] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202611011810 TO 202611030010]
+[2026-11-03 08:10:05] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，9.2s 后重试（第 1/2 次）
+[2026-11-03 08:10:16] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，17.0s 后重试（第 2/2 次）
+[2026-11-03 08:10:33] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-03 08:10:35] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，4.1s 后重试（第 1/2 次）
+[2026-11-03 08:10:41] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.2s 后重试（第 2/2 次）
+[2026-11-03 08:10:49] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-03 08:10:51] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.6s 后重试（第 1/2 次）
+[2026-11-03 08:10:56] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.7s 后重试（第 2/2 次）
+[2026-11-03 08:11:03] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-03 08:11:05] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.6s 后重试（第 1/2 次）
+[2026-11-03 08:11:09] RSS cs.AI：98 条（只取 announce_type=new）
+[2026-11-03 08:11:12] arXiv 解析出 98 篇
+[2026-11-03 08:11:15] Semantic Scholar 限流（OSDI），6s 后重试
+[2026-11-03 08:11:25] Semantic Scholar 限流（OSDI），12s 后重试
+[2026-11-03 08:11:40] Semantic Scholar 限流（SOSP），6s 后重试
+[2026-11-03 08:11:51] 会场 SOSP（CCF A）：返回 20 条，采用 12 条
+[2026-11-03 08:12:02] 会场 NSDI（CCF A）：返回 20 条，采用 19 条
+[2026-11-03 08:12:12] Semantic Scholar 限流（SIGCOMM），6s 后重试
+[2026-11-03 08:12:21] Semantic Scholar 限流（SIGCOMM），12s 后重试
+[2026-11-03 08:12:37] Semantic Scholar 限流（EuroSys），6s 后重试
+[2026-11-03 08:12:46] Semantic Scholar 限流（EuroSys），12s 后重试
+[2026-11-03 08:13:01] Semantic Scholar 限流（ASPLOS），6s 后重试
+[2026-11-03 08:13:11] Semantic Scholar 限流（ASPLOS），12s 后重试
+[2026-11-03 08:13:24] Semantic Scholar 限流（SC），6s 后重试
+[2026-11-03 08:13:31] Semantic Scholar 限流（SC），12s 后重试
+[2026-11-03 08:13:45] Semantic Scholar 限流（IEEE TPDS），6s 后重试
+[2026-11-03 08:13:52] Semantic Scholar 限流（IEEE TPDS），12s 后重试
+[2026-11-03 08:14:04] 期刊/会议合计 31 条（只含 CCF B 及以上）
+[2026-11-03 08:15:35] 精品候选（GPU cluster scheduling）：270 条
+[2026-11-03 08:15:38] 新增 98 篇，跳过看过的 31 篇
+[2026-11-03 08:15:51] 大模型处理 20/20 篇，用时 12.7s
+[2026-11-03 08:15:51] 微信推送已入队：[wxpush] 已排队：C:\Users\qiafe\.dsh\wxbridge\outbox\1793664951743-3872c7a6.json
+[2026-11-03 08:15:53] 完成：新增 98 篇 → E:\代码项目文件\论文\tools\arxiv_daily\briefs\2026-11-03.md
+[2026-11-03 09:10:01] 开始：窗口 2026-11-01 19:10 → 2026-11-03 01:10（UTC）
+[2026-11-03 09:10:01] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202611011910 TO 202611030110]
+[2026-11-03 09:10:04] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，8.9s 后重试（第 1/2 次）
+[2026-11-03 09:10:18] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，17.5s 后重试（第 2/2 次）
+[2026-11-03 09:10:35] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-03 09:10:36] RSS cs.CL：46 条（只取 announce_type=new）
+[2026-11-03 09:10:39] RSS cs.LG：111 条（只取 announce_type=new）
+[2026-11-03 09:10:42] RSS cs.AI：98 条（只取 announce_type=new）
+[2026-11-03 09:10:45] arXiv 解析出 255 篇
+[2026-11-03 09:10:49] Semantic Scholar 限流（OSDI），6s 后重试
+[2026-11-03 09:10:58] Semantic Scholar 限流（OSDI），12s 后重试
+[2026-11-03 09:11:17] Semantic Scholar 限流（SOSP），6s 后重试
+[2026-11-03 09:11:27] Semantic Scholar 限流（SOSP），12s 后重试
+[2026-11-03 09:11:43] Semantic Scholar 限流（NSDI），6s 后重试
+[2026-11-03 09:11:51] Semantic Scholar 限流（NSDI），12s 后重试
+[2026-11-03 09:12:05] Semantic Scholar 限流（SIGCOMM），6s 后重试
+[2026-11-03 09:12:12] Semantic Scholar 限流（SIGCOMM），12s 后重试
+[2026-11-03 09:12:31] Semantic Scholar 限流（EuroSys），6s 后重试
+[2026-11-03 09:12:48] 会场 EuroSys（CCF A）：返回 20 条，采用 16 条
+[2026-11-03 09:13:05] 会场 ASPLOS（CCF A）：返回 20 条，采用 16 条
+[2026-11-03 09:13:15] Semantic Scholar 限流（SC），6s 后重试
+[2026-11-03 09:13:22] Semantic Scholar 限流（SC），12s 后重试
+[2026-11-03 09:13:51] 会场 IEEE TPDS（CCF A · SCI 2区）：返回 20 条，采用 19 条
+[2026-11-03 09:13:57] 期刊/会议合计 51 条（只含 CCF B 及以上）
+[2026-11-03 09:17:21] 精品候选（KV cache management）：194 条
+[2026-11-03 09:17:38] 精品候选（GPU cluster scheduling）：270 条
+[2026-11-03 09:17:41] 新增 157 篇，跳过看过的 149 篇
+[2026-11-03 09:17:57] 大模型处理 20/20 篇，用时 15.6s
+[2026-11-03 09:17:57] 微信推送已入队：[wxpush] 已排队：C:\Users\qiafe\.dsh\wxbridge\outbox\1793668677373-5328203a.json
+[2026-11-03 09:17:59] 完成：新增 255 篇 → E:\代码项目文件\论文\tools\arxiv_daily\briefs\2026-11-03.md
+[2026-11-03 12:40:02] 开始：窗口 2026-11-01 22:40 → 2026-11-03 04:40（UTC）
+[2026-11-03 12:40:02] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202611012240 TO 202611030440]
+[2026-11-03 12:40:05] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，8.7s 后重试（第 1/2 次）
+[2026-11-03 12:41:00] HTTP 503，16.4s 后重试（第 2/2 次）
+[2026-11-03 12:41:16] arXiv API 取不到（抓取失败，已重试 2 次：HTTP Error 503: Service Unavailable），改用 RSS 当日公告兜底
+[2026-11-03 12:41:17] RSS cs.CL：46 条（只取 announce_type=new）
+[2026-11-03 12:41:20] RSS cs.LG：111 条（只取 announce_type=new）
+[2026-11-03 12:41:24] RSS cs.AI：98 条（只取 announce_type=new）
+[2026-11-03 12:41:27] arXiv 解析出 255 篇
+[2026-11-03 12:41:28] Semantic Scholar 限流（OSDI），6s 后重试
+[2026-11-03 12:41:36] Semantic Scholar 限流（OSDI），12s 后重试
+[2026-11-03 12:41:51] 会场 SOSP（CCF A）：返回 20 条，采用 12 条
+[2026-11-03 12:41:59] Semantic Scholar 限流（NSDI），6s 后重试
+[2026-11-03 12:42:07] Semantic Scholar 限流（NSDI），12s 后重试
+[2026-11-03 12:42:21] Semantic Scholar 限流（SIGCOMM），6s 后重试
+[2026-11-03 12:42:38] Semantic Scholar 限流（SIGCOMM），12s 后重试
+[2026-11-03 12:44:05] 会场 EuroSys 抓取失败：The read operation timed out
+[2026-11-03 12:44:11] Semantic Scholar 限流（ASPLOS），6s 后重试
+[2026-11-03 12:44:48] 会场 ASPLOS（CCF A）：返回 20 条，采用 16 条
+[2026-11-03 12:44:56] Semantic Scholar 限流（SC），6s 后重试
+[2026-11-03 12:45:07] 会场 SC（CCF A）：返回 20 条，采用 16 条
+[2026-11-03 12:45:15] Semantic Scholar 限流（IEEE TPDS），6s 后重试
+[2026-11-03 12:45:23] Semantic Scholar 限流（IEEE TPDS），12s 后重试
+[2026-11-03 12:45:35] 期刊/会议合计 44 条（只含 CCF B 及以上）
+[2026-11-03 12:47:04] 精品候选（GPU cluster scheduling）：270 条
+[2026-11-03 12:47:07] 新增 0 篇，跳过看过的 299 篇
+[2026-11-03 12:47:07] 本期无新增，当天日报已存在，保持原文件不动（--force 可覆盖成空日报）
+[2026-11-03 14:10:01] 开始：窗口 2026-11-02 00:10 → 2026-11-03 06:10（UTC）
+[2026-11-03 14:10:01] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202611020010 TO 202611030610]
+[2026-11-03 14:10:05] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，8.1s 后重试（第 1/2 次）
+[2026-11-03 14:10:16] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，17.4s 后重试（第 2/2 次）
+[2026-11-03 14:10:33] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-03 14:10:35] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.4s 后重试（第 1/2 次）
+[2026-11-03 14:10:41] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.9s 后重试（第 2/2 次）
+[2026-11-03 14:10:48] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-03 14:10:48] RSS cs.LG：0 条（只取 announce_type=new）
+[2026-11-03 14:10:51] RSS cs.AI：0 条（只取 announce_type=new）
+[2026-11-03 14:10:54] 运行失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-03 14:10:54] Traceback (most recent call last):
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1293, in main
+    return run(args)
+           ^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1140, in run
+    papers, total = fetch_window(cfg, start, end, max_results)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 228, in fetch_window
+    root = ET.fromstring(http_get(url, attempts=2, backoff=8.0))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 146, in http_get
+    raise RuntimeError("抓取失败，已重试 %d 次：%s" % (attempts, last_error))
+RuntimeError: 抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+
+[2026-11-04 08:10:02] 开始：窗口 2026-11-02 18:10 → 2026-11-04 00:10（UTC）
+[2026-11-04 08:10:02] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202611021810 TO 202611040010]
+[2026-11-04 08:10:14] API 命中 31 条（本次最多取 1200 条）
+[2026-11-04 08:10:14] arXiv 解析出 31 篇
+[2026-11-04 08:10:15] Semantic Scholar 限流（OSDI），6s 后重试
+[2026-11-04 08:10:22] Semantic Scholar 限流（OSDI），12s 后重试
+[2026-11-04 08:10:34] Semantic Scholar 限流（SOSP），6s 后重试
+[2026-11-04 08:10:41] 会场 SOSP（CCF A）：返回 20 条，采用 12 条
+[2026-11-04 08:10:48] Semantic Scholar 限流（NSDI），6s 后重试
+[2026-11-04 08:10:55] 会场 NSDI（CCF A）：返回 20 条，采用 19 条
+[2026-11-04 08:11:02] Semantic Scholar 限流（SIGCOMM），6s 后重试
+[2026-11-04 08:11:09] Semantic Scholar 限流（SIGCOMM），12s 后重试
+[2026-11-04 08:11:24] Semantic Scholar 限流（EuroSys），6s 后重试
+[2026-11-04 08:11:33] Semantic Scholar 限流（EuroSys），12s 后重试
+[2026-11-04 08:11:48] Semantic Scholar 限流（ASPLOS），6s 后重试
+[2026-11-04 08:11:58] Semantic Scholar 限流（ASPLOS），12s 后重试
+[2026-11-04 08:12:13] Semantic Scholar 限流（SC），6s 后重试
+[2026-11-04 08:12:24] 会场 SC（CCF A）：返回 20 条，采用 16 条
+[2026-11-04 08:12:32] Semantic Scholar 限流（IEEE TPDS），6s 后重试
+[2026-11-04 08:12:40] Semantic Scholar 限流（IEEE TPDS），12s 后重试
+[2026-11-04 08:12:52] 期刊/会议合计 47 条（只含 CCF B 及以上）
+[2026-11-04 08:13:28] 精品候选（LLM inference serving）：300 条
+[2026-11-04 08:13:55] 精品候选（KV cache management）：197 条
+[2026-11-04 08:14:48] 新增 31 篇，跳过看过的 47 篇
+[2026-11-04 08:15:01] 大模型处理 20/20 篇，用时 13.0s
+[2026-11-04 08:15:01] 微信推送已入队：[wxpush] 已排队：C:\Users\qiafe\.dsh\wxbridge\outbox\1793751301768-5467cc75.json
+[2026-11-04 08:15:03] 完成：新增 31 篇 → E:\代码项目文件\论文\tools\arxiv_daily\briefs\2026-11-04.md
+[2026-11-04 09:10:01] 开始：窗口 2026-11-02 19:10 → 2026-11-04 01:10（UTC）
+[2026-11-04 09:10:01] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202611021910 TO 202611040110]
+[2026-11-04 09:10:03] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，9.1s 后重试（第 1/2 次）
+[2026-11-04 09:10:14] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，16.6s 后重试（第 2/2 次）
+[2026-11-04 09:10:31] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-04 09:10:33] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，4.1s 后重试（第 1/2 次）
+[2026-11-04 09:10:39] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.3s 后重试（第 2/2 次）
+[2026-11-04 09:10:46] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-04 09:10:48] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.1s 后重试（第 1/2 次）
+[2026-11-04 09:10:53] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.2s 后重试（第 2/2 次）
+[2026-11-04 09:10:59] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-04 09:11:01] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，4.1s 后重试（第 1/2 次）
+[2026-11-04 09:11:08] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.1s 后重试（第 2/2 次）
+[2026-11-04 09:11:14] RSS cs.AI 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-04 09:11:14] 运行失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-04 09:11:14] Traceback (most recent call last):
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1293, in main
+    return run(args)
+           ^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1140, in run
+    papers, total = fetch_window(cfg, start, end, max_results)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 228, in fetch_window
+    root = ET.fromstring(http_get(url, attempts=2, backoff=8.0))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 146, in http_get
+    raise RuntimeError("抓取失败，已重试 %d 次：%s" % (attempts, last_error))
+RuntimeError: 抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+
+[2026-11-04 12:40:01] 开始：窗口 2026-11-02 22:40 → 2026-11-04 04:40（UTC）
+[2026-11-04 12:40:01] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202611022240 TO 202611040440]
+[2026-11-04 12:40:04] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，8.6s 后重试（第 1/2 次）
+[2026-11-04 12:40:14] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，16.2s 后重试（第 2/2 次）
+[2026-11-04 12:40:31] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-04 12:40:33] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.5s 后重试（第 1/2 次）
+[2026-11-04 12:40:43] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.2s 后重试（第 2/2 次）
+[2026-11-04 12:40:50] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-04 12:40:52] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.2s 后重试（第 1/2 次）
+[2026-11-04 12:40:57] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.1s 后重试（第 2/2 次）
+[2026-11-04 12:41:04] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-04 12:41:05] RSS cs.AI：222 条（只取 announce_type=new）
+[2026-11-04 12:41:08] arXiv 解析出 222 篇
+[2026-11-04 12:41:09] Semantic Scholar 限流（OSDI），6s 后重试
+[2026-11-04 12:41:20] Semantic Scholar 限流（OSDI），12s 后重试
+[2026-11-04 12:41:45] 会场 SOSP（CCF A）：返回 20 条，采用 12 条
+[2026-11-04 12:41:52] Semantic Scholar 限流（NSDI），6s 后重试
+[2026-11-04 12:41:59] Semantic Scholar 限流（NSDI），12s 后重试
+[2026-11-04 12:42:11] Semantic Scholar 限流（SIGCOMM），6s 后重试
+[2026-11-04 12:42:18] Semantic Scholar 限流（SIGCOMM），12s 后重试
+[2026-11-04 12:42:31] Semantic Scholar 限流（EuroSys），6s 后重试
+[2026-11-04 12:42:37] Semantic Scholar 限流（EuroSys），12s 后重试
+[2026-11-04 12:42:50] Semantic Scholar 限流（ASPLOS），6s 后重试
+[2026-11-04 12:43:59] 会场 ASPLOS 抓取失败：<urlopen error _ssl.c:993: The handshake operation timed out>
+[2026-11-04 12:44:01] 会场 SC（CCF A）：返回 20 条，采用 16 条
+[2026-11-04 12:44:09] Semantic Scholar 限流（IEEE TPDS），6s 后重试
+[2026-11-04 12:44:16] Semantic Scholar 限流（IEEE TPDS），12s 后重试
+[2026-11-04 12:44:28] 期刊/会议合计 28 条（只含 CCF B 及以上）
+[2026-11-04 12:46:01] 精品候选（GPU cluster scheduling）：270 条
+[2026-11-04 12:46:04] 新增 216 篇，跳过看过的 34 篇
+[2026-11-04 12:46:38] 大模型处理 20/20 篇，用时 34.0s
+[2026-11-04 12:46:39] 微信推送已入队：[wxpush] 已排队：C:\Users\qiafe\.dsh\wxbridge\outbox\1793767599120-58fa1279.json
+[2026-11-04 12:46:41] 完成：新增 231 篇 → E:\代码项目文件\论文\tools\arxiv_daily\briefs\2026-11-04.md
+[2026-11-04 14:10:01] 开始：窗口 2026-11-03 00:10 → 2026-11-04 06:10（UTC）
+[2026-11-04 14:10:01] 查询：(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND submittedDate:[202611030010 TO 202611040610]
+[2026-11-04 14:10:03] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，8.9s 后重试（第 1/2 次）
+[2026-11-04 14:10:14] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，16.8s 后重试（第 2/2 次）
+[2026-11-04 14:10:31] arXiv API 取不到（抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>），改用 RSS 当日公告兜底
+[2026-11-04 14:10:33] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.3s 后重试（第 1/2 次）
+[2026-11-04 14:10:39] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，6.7s 后重试（第 2/2 次）
+[2026-11-04 14:10:45] RSS cs.CL 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-04 14:10:47] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.7s 后重试（第 1/2 次）
+[2026-11-04 14:10:53] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.2s 后重试（第 2/2 次）
+[2026-11-04 14:11:00] RSS cs.LG 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-04 14:11:03] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，3.4s 后重试（第 1/2 次）
+[2026-11-04 14:11:08] 网络错误 <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>，7.4s 后重试（第 2/2 次）
+[2026-11-04 14:11:15] RSS cs.AI 失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-04 14:11:15] 运行失败：抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+[2026-11-04 14:11:15] Traceback (most recent call last):
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1293, in main
+    return run(args)
+           ^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 1140, in run
+    papers, total = fetch_window(cfg, start, end, max_results)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 228, in fetch_window
+    root = ET.fromstring(http_get(url, attempts=2, backoff=8.0))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\代码项目文件\论文\tools\arxiv_daily\arxiv_daily.py", line 146, in http_get
+    raise RuntimeError("抓取失败，已重试 %d 次：%s" % (attempts, last_error))
+RuntimeError: 抓取失败，已重试 2 次：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+

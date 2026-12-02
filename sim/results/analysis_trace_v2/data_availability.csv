@@ -1,5 +1,5 @@
 ﻿mode,run_id,runs,paired,manifest,code_version,code_dirty,n_rows,n_cells,strategies,n_seeds,p_holm 来源,多余 run_id
-main,20260922T210019Z,有,有,有,a9acad1,干净,600,120,LeastLoad/LeastQueue/NetworkAware/NetworkAware2/Random,5,运行产物,20260922T183315Z
+main,20261030T1310Z,有,有,有,d87ef8d,干净,1200,240,LeastLoad/LeastQueue/NetworkAware/NetworkAware2/Random,10,运行产物,"20260922T183315Z,20260922T210019Z"
 staleness,20260922T203004Z,有,有,有,a9acad1,干净,480,96,LeastLoad/LeastQueue/NetworkAware/NetworkAware2/Random,3,运行产物,20260922T181435Z
 datavolume,20260922T192223Z,有,有,有,uncommitted,干净,240,48,LeastLoad/LeastQueue/NetworkAware/NetworkAware2/Random,3,运行产物,20260922T165504Z
 convergence,20260922T185339Z,有,有,有,uncommitted,干净,100,20,LeastLoad/LeastQueue/NetworkAware/NetworkAware2/Random,20,运行产物,"20260922T160347Z,20260922T162817Z"

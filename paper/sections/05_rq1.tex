@@ -24,6 +24,7 @@ score, $v_2$ = transfer time $+$ link-queue drain. ``normal'' is a uniform-link 
 network term can carry no information there, and it indeed delivers $\approx0$.}
 \label{tab:rq1main}
 \small
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}llrrrr@{}}
 \toprule
 & & \multicolumn{2}{c}{fresh} & \multicolumn{2}{c}{stale (2\,s / 30\,s)} \\
@@ -43,7 +44,8 @@ mixed         & normal   & $0.0$   & $-0.5$  & $0.0$   & $+0.7$ \\
 mixed         & degraded & $-11.4$ & $-71.5$ & $-9.5$  & $-66.8$ \\
 mixed         & unstable & $-3.1$  & $-26.2$ & $-4.3$  & $-8.9$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 
 Three boundary conditions are visible already. First, the \emph{heterogeneous static} network
@@ -100,6 +102,7 @@ bandwidth (Eq.~\ref{eq:alignment}), measured on the configuration itself. ``alig
 control: the network term should add nothing, and does not.}
 \label{tab:alignment}
 \small
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}llrrrr@{}}
 \toprule
 Workload & Network & $\rho$ & $\Delta$p95 (\%) & 95\% CI & $n$ \\
@@ -121,7 +124,8 @@ Workload & Network & $\rho$ & $\Delta$p95 (\%) & 95\% CI & $n$ \\
   & & $+0.50$ & $-29.7$ & $\pm7.6$ & 10 \\
   & & $+1.00$ & $-11.7$ & $\pm3.1$ & 10 \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 
 \subsection{Comparison against standard and mechanism-level baselines}
@@ -174,7 +178,7 @@ $\max(\text{compute},\text{network})$ (Helix-style). ``NA2'' = NetworkAware2.}
 \label{tab:baselines}
 \small
 \setlength{\tabcolsep}{6pt}
-\resizebox{\linewidth}{!}{%
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}llrrrrr@{}}
 \toprule
 Source & Cell & P2C & P2CNet & Cong.\ only & Bottleneck & NA2 \\

@@ -59,8 +59,8 @@ them while a simulation also ran on the same host and three on an otherwise idle
 policy vs.\ the network-blind one; negative is better). Only the fresh, moderate-load cell has a
 stable direction.}
 \label{tab:realrepeats}
-\footnotesize
 \setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}llrrrrrrr@{}}
 \toprule
 Load & State & \multicolumn{3}{c}{with a concurrent job} & \multicolumn{3}{c}{idle machine} \\
@@ -72,7 +72,8 @@ Load & State & \multicolumn{3}{c}{with a concurrent job} & \multicolumn{3}{c}{id
 8 & 0\,s & $-7.5$  & $-3.8$  & $+1.9$  & $-5.4$  & $-16.8$ & $+2.0$  \\
 8 & 3\,s & $+23.4$ & $+15.0$ & $-11.4$ & $-8.6$  & $-11.8$ & $+2.7$  \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}%
 \end{table}
 
 Figure~\ref{fig:real} shows the six repeats. Three conclusions follow, one of which is a retraction of our own earlier observation.
@@ -145,7 +146,7 @@ Tencent $\rightarrow$ Alibaba & concurrency 4 & 14.87 & 21.30 & 0.0171 & 15.95 &
 \multicolumn{7}{l}{KV ledger: $28{,}798.9$ bytes/token; $100$ transfers/round; failures $=0$; local recomputation $=0$.}\\
 \bottomrule
 \end{tabular}%
-}
+}%
 \end{table}
 
 Figure~\ref{fig:cloudttft}(a) places the four deployment forms on the same descriptive scale.

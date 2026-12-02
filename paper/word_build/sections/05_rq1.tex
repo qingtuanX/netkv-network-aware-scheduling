@@ -56,34 +56,67 @@ seeds). Third, the uniform-link control confirms the mechanism rather than merel
 sanity check: with identical links everywhere there is nothing for the network term to
 exploit, and the effect is $0.0\%$ for $v_1$ in $12/12$ cells.
 
-\subsection{Network share is an on/off gate, not a dial}
+\subsection{Network share is a two-sided boundary}
 \begin{figure}[t]
 \centering
-\includegraphics[width=\columnwidth]{figures/fig_benefit_vs_netshare.svg}
-\caption{Benefit of the network-aware score against the network-blind baseline as a function of
-the fraction of end-to-end time spent moving bytes. Each point is one configuration
-(link-scale profile $\times$ workload class) at ten seeds; the two payload regimes are separated
-by the vertical gap. Below a network share of a few percent the effect is indistinguishable from
-zero.}
+\includegraphics[width=\columnwidth]{fig_benefit_vs_netshare}
+\caption{$\Delta$p95 against realized network time share, sweeping ten payload sizes
+(4 B--330 kB per context token) against four link-scale profiles and four workload classes
+at ten seeds per cell. (a) Three regimes: inert below $10^{-3}$, mildly harmful between
+$10^{-3}$ and $5\times10^{-2}$, and beneficial above roughly 0.1. (b) The same measurements
+zoomed on the harmful band: the effect there is small but mostly positive
+($+0.9$ to $+3.8\%$ for three of the four workload classes; compute-heavy dips to $-1.7\%$),
+which no share gate can produce, because a gate can only drive
+$\Delta$p95 toward zero.}
 \label{fig:netshare}
 \end{figure}
-The cleanest boundary is the amount of traffic that crosses the network at all. Figure~\ref{fig:netshare} shows it across all four link-scale profiles. Holding
-everything else fixed and switching the payload model from KV-cache transfer
-(330 KB/token) to token-id-only (4 B/token) drives the measured network
-share from $0.72$--$0.90$ to $0.00$--$0.02$, and the benefit from
-$-54.2\%$/$-10.5\%$/$-5.4\%$ (compute-heavy/mixed/low-latency, heterogeneous static network) to
-$-1.1\%$/$-0.6\%$/$-0.0\%$. Averaging over four link-scale profiles, the token-id-only regime
-yields $\Delta$p95 of $-0.6$ to $+0.7\%$ for every workload --- indistinguishable from zero.
-Note this is not a tautology of our network-share gate of \S\ref{sec:policy:adaptive}: the gate
-only zeroes \emph{some} decisions (\texttt{w\_gated\_frac} $=0.09$--$0.19$ in the KV regime), and
-the residual decisions still have to be scored correctly, which is why the KV regime retains a
-$10$--$54\%$ effect rather than disappearing.
+The boundary variable is how much of a request's end-to-end time is spent moving bytes.
+The earlier design compared two payload models only, KV-cache transfer at
+\SI{330}{\kilo\byte}/token (share $0.72$--$0.90$) and token-id-only at
+\SI{4}{\byte}/token (share $10^{-5}$), which leaves everything between unmeasured,
+including the $0.10$ threshold of the \S\ref{sec:policy:adaptive} gate. Figure~\ref{fig:netshare}
+replaces the two points with ten payload sizes from \SI{4}{\byte} to
+\SI{330}{\kilo\byte} per context token, crossed with the four link-scale profiles,
+the four workload classes and ten seeds per cell, so that share is sampled from
+$2\times10^{-6}$ to $0.67$ with points inside the transition.
+
+The curve has three regimes. Below a share of about $10^{-3}$ the score is inert,
+within $\pm1\%$ for every workload and profile except a single mixed point ($+1.02\%$):
+transfer time is too small a part of the request to reorder any worker. Between $10^{-3}$
+and $5\times10^{-2}$ it is mildly harmful for three of the four classes, by up to
+$+0.9\%$ (data-heavy) to $+3.8\%$ (mixed), while compute-heavy dips to $-1.7\%$ within
+the same band. The benefit reaches $-1\%$ at $0.0355$--$0.20$ and $-5\%$ at $0.09$--$0.22$.
+Above that it grows rapidly: $-6$ to $-55\%$ at share $0.2$--$0.4$, and $-23$ to $-74\%$
+at $0.5$--$0.6$.
+
+This is the opposite of what a gate artifact would look like. The \S\ref{sec:policy:adaptive}
+gate can only drive $\Delta$p95 toward zero: when it closes on every decision it reproduces
+LeastLoad exactly, which we verified, since at floor $0.20$ six cells close on $100\%$ of
+decisions and return $0.000\%$ with zero spread across seeds. It cannot manufacture the
+up-to-$+3.8\%$ penalty we measure in the harmful band; if anything it removes part of it.
+The score plotted in Figure~\ref{fig:netshare} carries no gate at all, because the gate
+belongs to the discounted family of \S\ref{sec:discount}.
+
+The gate is still worth its $0.10$, but for a different reason than the earlier text gave.
+It is evaluated on a share predicted from the observed mean link bandwidth before routing,
+whereas the axis of Figure~\ref{fig:netshare} is the share realized after routing, and the
+two differ enough that a realized share of $0.7$ still leaves $9$--$13\%$ of mixed-traffic
+decisions predicted below $0.10$ and zeroed (essentially none for data-heavy). Closing them
+shifts $\Delta$p95 by $-6.7$ to $+0.8$ points (mean $-1.5$), mostly in the direction of a
+larger benefit, so the gate mostly removes decisions on which the network term was wrong.
+A floor of $0.20$ is too aggressive: it gates $0.1$--$91.3\%$ of decisions across the cells
+it does not close outright and shifts $\Delta$p95 by $-9.9$ to $+19.0$ points. The threshold
+is therefore a guard against the harmful band, not the location of the boundary itself.
+
+Share explains whether a network term can pay; it does not explain how much it pays.
+At share $0.2$--$0.4$ the four workload classes span $-6$ to $-55\%$, and
+\S\ref{sec:rq1:alignment} shows that the residual is compute--bandwidth alignment.
 
 \subsection{Alignment: an important explanatory factor for the magnitude}
 \label{sec:rq1:alignment}
 We now vary \emph{only the pairing} between compute capacity and link bandwidth, holding both
 multisets fixed, and re-run the full grid with ten seeds per cell. The result
-(Table~\ref{tab:alignment}) is the paper's most robust mechanism finding: when the two rankings
+(Table~\ref{tab:alignment}) is the paper's clearest mechanism finding: when the two rankings
 agree ($\rho=+1$), network awareness yields $-3.3\%$ --- statistically distinguishable from zero
 but operationally nothing --- while when they maximally disagree ($\rho=-1$) it yields
 $-68.2\%$. Group tests over seeds separate the two regimes completely
@@ -217,7 +250,7 @@ period four and an $N$-step bandwidth ramp, the extreme correlations become unre
 ($|\rho|$: $1.00$ at $N{=}3,4$; $0.49$ at $N{=}8$; $0.24$ at $N{=}16$). Within each size the
 trend is still monotone and significant ($\rho_s=+0.94,+0.82,+0.78$). Reporting
 ``the effect decays with scale'' would therefore be wrong: the deployed (anti) benefit is
-scale-robust, and what decays is our ability to construct a well-aligned \emph{control} at large
+persists across scales, and what decays is our ability to construct a well-aligned \emph{control} at large
 $N$ --- a manipulation limitation we disclose rather than a mechanism.
 
 Second, could the benefit simply be LeastLoad ``getting lucky'' with links at larger sizes? We

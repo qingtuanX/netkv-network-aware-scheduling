@@ -21,6 +21,7 @@ exactly ineffective). Table~\ref{tab:staleness2d} and Fig.~\ref{fig:staleness2d}
 a row isolates queue age.}
 \label{tab:staleness2d}
 \small
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
 \multicolumn{1}{c}{} & \multicolumn{4}{c}{link age} \\
@@ -37,7 +38,8 @@ queue age & \SI{0}{\second} & \SI{1}{\second} & \SI{15}{\second} & \SI{60}{\seco
 \SI{1}{\second}  & $-15$ & $-16$ & $-11$ & $-8$  \\
 \SI{5}{\second}  & $-4$  & $-7$  & $0$   & $-1$  \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 
 First, \textbf{link state barely expires}. Holding the queue fresh, moving the link snapshot from

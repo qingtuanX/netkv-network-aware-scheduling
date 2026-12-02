@@ -1,51 +1,57 @@
-% ===========================================================================
-%  Elsevier 版入口（elsarticle）—— 与 IEEE 版共用同一批 sections/ 与 refs.bib
-%
-%  什么时候用这个：目标期刊是 Elsevier 系（Computer Networks、Journal of Systems
-%  Architecture、Future Generation Computer Systems、JPDC …）时用本文件编译；
-%  目标期刊是 IEEE 系（TPDS、ToN、TSC …）时用 `main.tex`。
-%
-%  编译：bash build_elsevier.sh
-%
-%  【两个版本的实际差别】只有三处，正文节文件完全共用：
-%    1) 文档类与「标题/作者/摘要/关键词」的写法（elsarticle 用 frontmatter 环境）；
-%    2) 参考文献样式：elsarticle-num（编号制）；IEEE 版用 IEEEtran.bst；
-%    3) 版面：elsarticle 的 preprint 模式是单栏、12pt，适合投稿时"内容优先"。
-% ===========================================================================
-\documentclass[preprint,12pt]{elsarticle}
+﻿%% CAS double-column template (cas-dc) for Computer Networks submission
+%% Compile: pdflatex + bibtex + pdflatex x 2
 
+\documentclass[a4paper,fleqn]{cas-dc}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amsmath,amssymb}
 \usepackage{graphicx}
 \usepackage{booktabs}
-\usepackage{amsmath,amssymb}
 \usepackage{url}
 \usepackage{xcolor}
 \usepackage{array}
 \usepackage{multirow}
 \usepackage{siunitx}
-\usepackage[hidelinks]{hyperref}
+% hyperref loaded by cas-common.sty
 
 \graphicspath{{figures/}}
 \DeclareGraphicsExtensions{.pdf,.png,.jpg}
 \setlength{\emergencystretch}{3em}
 \newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
 
-% 期刊名（投稿系统里一般要求填；换成你的目标期刊）
-\journal{Computer Networks}
+
+\def\tsc#1{\csdef{#1}{\textsc{\lowercase{#1}}\xspace}}
+\tsc{WGM}
+\tsc{QE}
 
 \begin{document}
+\let\WriteBookmarks\relax
+\def\floatpagepagefraction{1}
+\def\textpagefraction{.001}
 
-\begin{frontmatter}
+\shorttitle{The Price of Stale State}
+\shortauthors{Hao et al.}
 
-\title{The Price of Stale State: When Does Network Awareness Pay in
-       LLM Inference Serving?}
+\title[mode=title]{The Price of Stale State: When Does Network Awareness Pay in LLM Inference Serving?}
 
-% ★★★ 署名占位符：把方括号里的内容换成你自己的信息 ★★★
-\author[inst1]{[Author Name]}
-\address[inst1]{[Affiliation], [City], [Country]. [email@example.org]}
-% 多作者写法：
-%   \author[inst1]{First Author\corref{cor1}}
-%   \ead{first@example.org}
-%   \cortext[cor1]{Corresponding author.}
+\tnotemark[1]
+\tnotetext[1]{This work was supported in part by [funding source].}
+
+\author[1]{Weiguo Hao}
+\cormark[1]
+\fnmark[1]
+\ead{2410250817@henu.edu.cn}
+\credit{Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Writing -- original draft, Visualization}
+
+\affiliation[1]{organization={Henan University},
+            addressline={Kaifeng, Henan},
+            city={Kaifeng},
+            postcode={475001},
+            state={Henan},
+            country={China}}
+
+\cortext[1]{Corresponding author.}
+\fntext[1]{Author of correspondence.}
 
 \begin{abstract}
 Network-aware request scheduling for LLM inference---routing each request to the worker
@@ -72,12 +78,20 @@ two-cloud deployment anchor: bidirectional KV transfer works, at a substantially
 first-token cost than the same-cloud split---no scaling law is claimed.
 \end{abstract}
 
-\begin{keyword}
+\begin{highlights}
+\item Network awareness pays only when compute--bandwidth rankings disagree; it is negligible when they agree.
+\item Queue state expires 10x faster than link state; the ``60 s is fine'' result swept only the slow channel.
+\item Per-channel discounting retains 90--99\% of the benefit under stale link state; uniform discounting destroys it.
+\item On real containers, state reads cost 56--876 ms vs.\ 12 us in-cluster, with threshold-like tail impact.
+\item Negative results and refuted hypotheses are reported alongside positive findings.
+\end{highlights}
+
+\begin{keywords}
 LLM inference serving \sep network-aware scheduling \sep state staleness \sep telemetry \sep
 measurement study \sep tail latency \sep negative results \sep reproducibility
-\end{keyword}
+\end{keywords}
 
-\end{frontmatter}
+\maketitle
 
 \input{sections/01_intro}
 \input{sections/02_related}
@@ -90,7 +104,10 @@ measurement study \sep tail latency \sep negative results \sep reproducibility
 \input{sections/09_threats}
 \input{sections/10_conclusion}
 
-\bibliographystyle{elsarticle-num}
+\printcredits
+
+\bibliographystyle{cas-model2-names}
 \bibliography{refs}
 
 \end{document}
+

@@ -7,7 +7,7 @@
 ==============================================================================
 §0 数据可用性检查
 ==============================================================================
-  main         完整    run_id=20260922T194958Z       code=uncommitted  rows=  600 cells= 120 seeds= 5  缺: 无
+  main         完整    run_id=20261030T1310Z         code=d87ef8d      rows= 1200 cells= 240 seeds=10  缺: 无
   staleness    完整    run_id=20260922T193216Z       code=uncommitted  rows=  480 cells=  96 seeds= 3  缺: 无
   datavolume   完整    run_id=20260922T190445Z       code=uncommitted  rows=  240 cells=  48 seeds= 3  缺: 无
   convergence  完整    run_id=20260922T185339Z       code=uncommitted  rows=  100 cells=  20 seeds=20  缺: 无
@@ -73,153 +73,153 @@
 ==============================================================================
   [表] results\analysis_v2\rq1_effect_workload_network_staleness.csv  (72 行)
   主矩阵已覆盖 24 / 24 个 (workload×network×staleness) 组合
-  每组合种子数: [5]
+  每组合种子数: [10]
 
   --- 逐条效应（Δp95<0 = NetworkAware 更优）---
   workload      network   stalenessbaseline        Δp95%    ±se     ΔSLO net_share  cliffs    效力   p_holm    rho  判定 / 尾-中位关系
-  compute_heavy degraded  fresh   LeastLoad      -55.11   1.24  -0.1150    0.7172  -0.356     中   0.0000  0.400  NA更优(p95,全部 cell 显著) / 方向一致
-  compute_heavy degraded  fresh   LeastQueue     -20.70   2.84  -0.0714    0.7172  -0.201     小   0.0000  0.400  NA更优(p95,全部 cell 显著) / 方向一致
-  compute_heavy degraded  fresh   Random         -67.37   1.56  -0.1179    0.7172  -0.250     小   0.0000  0.400  NA更优(p95,全部 cell 显著) / 方向一致
-  compute_heavy degraded  stale   LeastLoad       -4.56   1.78  +0.0152    0.6517   0.006   可忽略   0.0000  0.400  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  compute_heavy degraded  stale   LeastQueue     +36.98   2.68  +0.0157    0.6517   0.053   可忽略   0.0000  0.400  NA劣化(p95,全部 cell 显著) / 方向一致
-  compute_heavy degraded  stale   Random         -16.53   2.07  +0.1819    0.6517   0.273     小   0.0000  0.400  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  compute_heavy degraded  fresh   LeastLoad      -56.37   1.22  -0.1214    0.7125  -0.358     中   0.0000  0.400  NA更优(p95,全部 cell 显著) / 方向一致
+  compute_heavy degraded  fresh   LeastQueue     -22.77   2.06  -0.0754    0.7125  -0.214     小   0.0000  0.400  NA更优(p95,全部 cell 显著) / 方向一致
+  compute_heavy degraded  fresh   Random         -67.94   0.87  -0.1232    0.7125  -0.276     小   0.0000  0.400  NA更优(p95,全部 cell 显著) / 方向一致
+  compute_heavy degraded  stale   LeastLoad       -5.47   1.09  +0.0154    0.6521  -0.002   可忽略   0.0104  0.400  NA更优(p95,部分 cell 显著) / 方向一致
+  compute_heavy degraded  stale   LeastQueue     +37.23   2.15  +0.0165    0.6521   0.053   可忽略   0.0000  0.400  NA劣化(p95,全部 cell 显著) / 方向一致
+  compute_heavy degraded  stale   Random         -14.91   1.65  +0.1824    0.6521   0.286     小   0.0000  0.400  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
   compute_heavy normal    fresh   LeastLoad       +0.00   0.00  +0.0000    0.0048   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
-  compute_heavy normal    fresh   LeastQueue     -15.37   0.66  +0.0182    0.0048   0.150     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  compute_heavy normal    fresh   Random         -98.20   0.04  -0.0184    0.0048  -0.356     中   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
+  compute_heavy normal    fresh   LeastQueue     -15.69   0.44  +0.0161    0.0048   0.146   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  compute_heavy normal    fresh   Random         -98.24   0.04  -0.0197    0.0048  -0.343     中   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
   compute_heavy normal    stale   LeastLoad       +0.00   0.00  +0.0000    0.0032   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
-  compute_heavy normal    stale   LeastQueue     -26.74   1.48  +0.0292    0.0032   0.065   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  compute_heavy normal    stale   Random         -96.24   0.05  +0.1508    0.0032  -0.106   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
-  compute_heavy unstable  fresh   LeastLoad       -9.77   2.17  -0.0286    0.1711  -0.260     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
-  compute_heavy unstable  fresh   LeastQueue     -25.37   2.16  -0.0086    0.1711   0.085   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  compute_heavy unstable  fresh   Random         -97.89   0.08  -0.0577    0.1711  -0.341     中   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
-  compute_heavy unstable  stale   LeastLoad       +3.14   4.44  +0.0170    0.2422   0.089   可忽略   0.0000  0.600  NA劣化(p95,全部 cell 显著) / 方向一致
-  compute_heavy unstable  stale   LeastQueue     -22.39   4.81  +0.0368    0.2422   0.114   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  compute_heavy unstable  stale   Random         -95.54   0.21  +0.1677    0.2422  -0.009   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
-  data_heavy    degraded  fresh   LeastLoad      +12.37   1.84  +0.0305    0.8978   0.055   可忽略   0.0000  0.309  NA劣化(p95,全部 cell 显著) / 方向一致
-  data_heavy    degraded  fresh   LeastQueue    +145.97   2.85  +0.0805    0.8978   0.132   可忽略   0.0000  0.309  NA劣化(p95,全部 cell 显著) / 方向一致
-  data_heavy    degraded  fresh   Random         -90.29   0.36  +0.0075    0.8978  -0.110   可忽略   0.0000  0.309  NA更优(p95,全部 cell 显著) / 方向一致
-  data_heavy    degraded  stale   LeastLoad       +0.20   0.87  -0.0157    0.8504  -0.044   可忽略   0.0000  0.309  统计显著但效应可忽略(无实质差异) / 尾部变差/中位数改善
-  data_heavy    degraded  stale   LeastQueue     +97.88   1.99  -0.0165    0.8504  -0.071   可忽略   0.0716  0.309  NA劣化(p95,部分 cell 显著) / 尾部变差/中位数改善
-  data_heavy    degraded  stale   Random         -90.61   0.30  +0.0189    0.8504  -0.114   可忽略   0.0000  0.309  NA更优(p95,全部 cell 显著) / 方向一致
-  data_heavy    normal    fresh   LeastLoad       +0.00   0.00  +0.0000    0.0182   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
-  data_heavy    normal    fresh   LeastQueue     -16.89   1.20  +0.0273    0.0182   0.177     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  data_heavy    normal    fresh   Random         -98.07   0.07  -0.0219    0.0182  -0.322     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
-  data_heavy    normal    stale   LeastLoad       +0.00   0.00  +0.0000    0.0360   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
-  data_heavy    normal    stale   LeastQueue     -27.32   1.82  +0.0188    0.0360   0.087   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  data_heavy    normal    stale   Random         -97.74   0.08  +0.0772    0.0360  -0.182     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
-  data_heavy    unstable  fresh   LeastLoad       +2.86   2.26  -0.0125    0.6793  -0.019   可忽略   0.0692  0.463  NA劣化(p95,部分 cell 显著) / 尾部变差/中位数改善
-  data_heavy    unstable  fresh   LeastQueue     +24.56   2.31  +0.0447    0.6793   0.187     小   0.0000  0.463  NA劣化(p95,全部 cell 显著) / 方向一致
-  data_heavy    unstable  fresh   Random         -86.76   1.17  -0.0691    0.6793  -0.188     小   0.0000  0.463  NA更优(p95,全部 cell 显著) / 方向一致
-  data_heavy    unstable  stale   LeastLoad       +0.42   3.64  -0.0053    0.6433   0.009   可忽略   0.0000  0.463  统计显著但效应可忽略(无实质差异) / 方向一致
-  data_heavy    unstable  stale   LeastQueue      +6.80   4.79  +0.0051    0.6433   0.075   可忽略   0.0000  0.463  NA劣化(p95,全部 cell 显著) / 方向一致
-  data_heavy    unstable  stale   Random         -85.87   1.71  +0.0392    0.6433  -0.062   可忽略   0.0000  0.463  NA更优(p95,全部 cell 显著) / 方向一致
-  low_latency   degraded  fresh   LeastLoad       -6.34   1.25  -0.0201    0.8164  -0.171     小   0.0000  0.319  NA更优(p95,全部 cell 显著) / 方向一致
-  low_latency   degraded  fresh   LeastQueue     +83.62   1.86  +0.0284    0.8164  -0.049   可忽略   0.0287  0.319  NA劣化(p95,部分 cell 显著) / 尾部变差/中位数改善
-  low_latency   degraded  fresh   Random         -75.00   1.43  -0.0520    0.8164  -0.215     小   0.0000  0.319  NA更优(p95,全部 cell 显著) / 方向一致
-  low_latency   degraded  stale   LeastLoad       -1.31  10.84  +0.0182    0.6903  -0.001   可忽略   0.0000  0.319  NA更优(p95,全部 cell 显著) / 方向一致
-  low_latency   degraded  stale   LeastQueue     -23.00   3.57  +0.0108    0.6903  -0.064   可忽略   0.0000  0.319  NA更优(p95,全部 cell 显著) / 方向一致
-  low_latency   degraded  stale   Random         -23.76   6.61  +0.2052    0.6903   0.140   可忽略   0.0000  0.319  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  low_latency   normal    fresh   LeastLoad       +0.00   0.00  +0.0000    0.0125   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
-  low_latency   normal    fresh   LeastQueue     -16.39   1.01  +0.0181    0.0125   0.135   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  low_latency   normal    fresh   Random         -98.20   0.05  -0.0174    0.0125  -0.350     中   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
+  compute_heavy normal    stale   LeastQueue     -26.40   0.90  +0.0266    0.0032   0.078   可忽略   0.0000  0.600  NA更优(p95,部分 cell 显著) / 尾部改善/中位数变差
+  compute_heavy normal    stale   Random         -96.36   0.06  +0.1498    0.0032  -0.103   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
+  compute_heavy unstable  fresh   LeastLoad       -9.70   1.42  -0.0288    0.1681  -0.241     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
+  compute_heavy unstable  fresh   LeastQueue     -24.78   1.63  -0.0113    0.1681   0.081   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  compute_heavy unstable  fresh   Random         -98.00   0.05  -0.0613    0.1681  -0.316     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
+  compute_heavy unstable  stale   LeastLoad       +3.02   2.48  +0.0222    0.2219   0.054   可忽略   0.0000  0.600  NA劣化(p95,部分 cell 显著) / 方向一致
+  compute_heavy unstable  stale   LeastQueue     -23.67   3.03  +0.0335    0.2219   0.101   可忽略   0.0000  0.600  NA更优(p95,部分 cell 显著) / 尾部改善/中位数变差
+  compute_heavy unstable  stale   Random         -95.84   0.15  +0.1710    0.2219  -0.005   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
+  data_heavy    degraded  fresh   LeastLoad      +13.13   1.15  +0.0316    0.8982   0.053   可忽略   0.0000  0.309  NA劣化(p95,全部 cell 显著) / 方向一致
+  data_heavy    degraded  fresh   LeastQueue    +148.94   3.41  +0.0801    0.8982   0.133   可忽略   0.0000  0.309  NA劣化(p95,全部 cell 显著) / 方向一致
+  data_heavy    degraded  fresh   Random         -90.23   0.23  +0.0082    0.8982  -0.116   可忽略   0.0000  0.309  NA更优(p95,全部 cell 显著) / 方向一致
+  data_heavy    degraded  stale   LeastLoad       +0.50   0.56  -0.0147    0.8511  -0.047   可忽略   0.0000  0.309  统计显著但效应可忽略(无实质差异) / 尾部变差/中位数改善
+  data_heavy    degraded  stale   LeastQueue     +98.54   2.84  -0.0154    0.8511  -0.071   可忽略   0.0426  0.309  NA劣化(p95,部分 cell 显著) / 尾部变差/中位数改善
+  data_heavy    degraded  stale   Random         -90.52   0.21  +0.0212    0.8511  -0.114   可忽略   0.0000  0.309  NA更优(p95,全部 cell 显著) / 方向一致
+  data_heavy    normal    fresh   LeastLoad       +0.00   0.00  +0.0000    0.0180   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
+  data_heavy    normal    fresh   LeastQueue     -17.04   0.99  +0.0276    0.0180   0.177     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  data_heavy    normal    fresh   Random         -98.14   0.05  -0.0194    0.0180  -0.322     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
+  data_heavy    normal    stale   LeastLoad       +0.00   0.00  +0.0000    0.0359   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
+  data_heavy    normal    stale   LeastQueue     -26.94   0.89  +0.0181    0.0359   0.094   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  data_heavy    normal    stale   Random         -97.82   0.06  +0.0799    0.0359  -0.186     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
+  data_heavy    unstable  fresh   LeastLoad       +1.71   2.64  -0.0108    0.7054  -0.022   可忽略   0.0001  0.463  NA劣化(p95,部分 cell 显著) / 尾部变差/中位数改善
+  data_heavy    unstable  fresh   LeastQueue     +28.73   3.44  +0.0423    0.7054   0.183     小   0.0000  0.463  NA劣化(p95,全部 cell 显著) / 方向一致
+  data_heavy    unstable  fresh   Random         -86.75   0.91  -0.0695    0.7054  -0.174     小   0.0000  0.463  NA更优(p95,全部 cell 显著) / 方向一致
+  data_heavy    unstable  stale   LeastLoad       +0.44   1.87  -0.0077    0.6683  -0.014   可忽略   0.0000  0.463  统计显著但效应可忽略(无实质差异) / 尾部变差/中位数改善
+  data_heavy    unstable  stale   LeastQueue     +12.76   3.34  +0.0031    0.6683   0.046   可忽略   0.0000  0.463  NA劣化(p95,全部 cell 显著) / 方向一致
+  data_heavy    unstable  stale   Random         -86.14   1.12  +0.0362    0.6683  -0.019   可忽略   0.0000  0.463  NA更优(p95,全部 cell 显著) / 方向一致
+  low_latency   degraded  fresh   LeastLoad       -5.87   0.80  -0.0208    0.8162  -0.195     小   0.0000  0.319  NA更优(p95,全部 cell 显著) / 方向一致
+  low_latency   degraded  fresh   LeastQueue     +84.27   1.35  +0.0271    0.8162  -0.054   可忽略   0.2175  0.319  NA劣化(p95,部分 cell 显著) / 尾部变差/中位数改善
+  low_latency   degraded  fresh   Random         -74.84   0.94  -0.0522    0.8162  -0.223     小   0.0000  0.319  NA更优(p95,全部 cell 显著) / 方向一致
+  low_latency   degraded  stale   LeastLoad       -3.64   5.70  +0.0202    0.7009   0.026   可忽略   0.0000  0.319  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  low_latency   degraded  stale   LeastQueue     -20.84   2.95  +0.0093    0.7009   0.011   可忽略   0.0000  0.319  NA更优(p95,部分 cell 显著) / 尾部改善/中位数变差
+  low_latency   degraded  stale   Random         -22.74   4.65  +0.2072    0.7009   0.173     小   0.0000  0.319  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  low_latency   normal    fresh   LeastLoad       +0.00   0.00  +0.0000    0.0124   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
+  low_latency   normal    fresh   LeastQueue     -16.71   0.60  +0.0139    0.0124   0.132   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  low_latency   normal    fresh   Random         -98.24   0.04  -0.0177    0.0124  -0.341     中   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
   low_latency   normal    stale   LeastLoad       +0.00   0.00  +0.0000    0.0031   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
-  low_latency   normal    stale   LeastQueue      -7.48   4.43  -0.0009    0.0031   0.016   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  low_latency   normal    stale   Random         -82.35   0.90  +0.2140    0.0031   0.058   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  low_latency   unstable  fresh   LeastLoad      +16.54   6.81  -0.0019    0.6916  -0.050   可忽略   0.0000  0.504  NA劣化(p95,全部 cell 显著) / 尾部变差/中位数改善
-  low_latency   unstable  fresh   LeastQueue     +31.10  14.45  +0.0341    0.6916   0.150     小   0.0000  0.504  NA劣化(p95,全部 cell 显著) / 方向一致
-  low_latency   unstable  fresh   Random         -87.10   3.21  -0.0566    0.6916  -0.268     小   0.0000  0.504  NA更优(p95,全部 cell 显著) / 方向一致
-  low_latency   unstable  stale   LeastLoad      +30.08  25.93  -0.0051    0.4295   0.013   可忽略   0.0000  0.504  NA劣化(p95,部分 cell 显著) / 方向一致
-  low_latency   unstable  stale   LeastQueue     +54.38  18.19  -0.0223    0.4295   0.020   可忽略   0.0000  0.504  NA劣化(p95,全部 cell 显著) / 方向一致
-  low_latency   unstable  stale   Random         -41.43   5.51  +0.2379    0.4295   0.202     小   0.0000  0.504  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  mixed         degraded  fresh   LeastLoad      -11.40   1.61  +0.0246    0.8836  -0.068   可忽略   0.1659  0.323  NA更优(p95,部分 cell 显著) / 方向一致
-  mixed         degraded  fresh   LeastQueue    +104.06  10.79  +0.0839    0.8836   0.186     小   0.0000  0.323  NA劣化(p95,全部 cell 显著) / 方向一致
-  mixed         degraded  fresh   Random         -65.55   2.67  -0.0066    0.8836  -0.132   可忽略   0.0000  0.323  NA更优(p95,全部 cell 显著) / 方向一致
-  mixed         degraded  stale   LeastLoad       -9.49   1.79  -0.0193    0.8215  -0.052   可忽略   0.0000  0.323  NA更优(p95,全部 cell 显著) / 方向一致
-  mixed         degraded  stale   LeastQueue     +68.84   3.99  -0.0185    0.8215  -0.041   可忽略   0.0001  0.323  NA劣化(p95,部分 cell 显著) / 尾部变差/中位数改善
-  mixed         degraded  stale   Random         -59.84   4.22  +0.0458    0.8215  -0.091   可忽略   0.0000  0.323  NA更优(p95,全部 cell 显著) / 方向一致
-  mixed         normal    fresh   LeastLoad       +0.00   0.00  +0.0000    0.0144   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
-  mixed         normal    fresh   LeastQueue     -14.14   1.70  +0.0405    0.0144   0.235     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  mixed         normal    fresh   Random         -97.90   0.10  -0.0092    0.0144  -0.304     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
-  mixed         normal    stale   LeastLoad       +0.00   0.00  +0.0000    0.0227   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
-  mixed         normal    stale   LeastQueue     -29.73   1.89  +0.0277    0.0227   0.091   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
-  mixed         normal    stale   Random         -97.08   0.13  +0.1157    0.0227  -0.122   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
-  mixed         unstable  fresh   LeastLoad       -3.07   1.93  -0.0180    0.6378  -0.110   可忽略   0.0000  0.519  NA更优(p95,全部 cell 显著) / 方向一致
-  mixed         unstable  fresh   LeastQueue     +11.93   8.86  +0.0386    0.6378   0.196     小   0.0000  0.519  NA劣化(p95,全部 cell 显著) / 方向一致
-  mixed         unstable  fresh   Random         -92.99   0.90  -0.0432    0.6378  -0.183     小   0.0000  0.519  NA更优(p95,全部 cell 显著) / 方向一致
-  mixed         unstable  stale   LeastLoad       -4.27   2.20  -0.0129    0.5872  -0.071   可忽略   0.0000  0.519  NA更优(p95,全部 cell 显著) / 方向一致
-  mixed         unstable  stale   LeastQueue      -4.95   5.09  +0.0007    0.5872   0.007   可忽略   0.0000  0.519  NA更优(p95,部分 cell 显著) / 尾部改善/中位数变差
-  mixed         unstable  stale   Random         -91.68   0.82  +0.0881    0.5872   0.009   可忽略   0.0000  0.519  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  low_latency   normal    stale   LeastQueue      -5.38   3.26  +0.0063    0.0031   0.027   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  low_latency   normal    stale   Random         -82.47   0.81  +0.2069    0.0031   0.061   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  low_latency   unstable  fresh   LeastLoad       +9.70   4.00  -0.0037    0.7170  -0.056   可忽略   0.0000  0.504  NA劣化(p95,全部 cell 显著) / 尾部变差/中位数改善
+  low_latency   unstable  fresh   LeastQueue     +31.75   8.61  +0.0281    0.7170   0.142   可忽略   0.0000  0.504  NA劣化(p95,全部 cell 显著) / 方向一致
+  low_latency   unstable  fresh   Random         -85.86   2.40  -0.0565    0.7170  -0.249     小   0.0000  0.504  NA更优(p95,全部 cell 显著) / 方向一致
+  low_latency   unstable  stale   LeastLoad      +29.59  15.69  -0.0121    0.4695   0.075   可忽略   0.0000  0.504  NA劣化(p95,部分 cell 显著) / 方向一致
+  low_latency   unstable  stale   LeastQueue     +44.98  12.29  -0.0258    0.4695   0.054   可忽略   0.0000  0.504  NA劣化(p95,全部 cell 显著) / 方向一致
+  low_latency   unstable  stale   Random         -45.97   3.23  +0.2210    0.4695   0.205     小   0.0000  0.504  NA更优(p95,部分 cell 显著) / 尾部改善/中位数变差
+  mixed         degraded  fresh   LeastLoad      -11.91   1.24  +0.0243    0.8827  -0.064   可忽略   0.1957  0.323  NA更优(p95,部分 cell 显著) / 方向一致
+  mixed         degraded  fresh   LeastQueue     +98.98   5.87  +0.0842    0.8827   0.178     小   0.0000  0.323  NA劣化(p95,全部 cell 显著) / 方向一致
+  mixed         degraded  fresh   Random         -63.05   1.98  -0.0080    0.8827  -0.138   可忽略   0.0000  0.323  NA更优(p95,全部 cell 显著) / 方向一致
+  mixed         degraded  stale   LeastLoad      -10.26   1.26  -0.0212    0.8172  -0.080   可忽略   0.0000  0.323  NA更优(p95,全部 cell 显著) / 方向一致
+  mixed         degraded  stale   LeastQueue     +68.54   2.51  -0.0232    0.8172  -0.065   可忽略   0.0000  0.323  NA劣化(p95,部分 cell 显著) / 尾部变差/中位数改善
+  mixed         degraded  stale   Random         -56.70   2.61  +0.0457    0.8172  -0.101   可忽略   0.0000  0.323  NA更优(p95,全部 cell 显著) / 方向一致
+  mixed         normal    fresh   LeastLoad       +0.00   0.00  +0.0000    0.0141   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
+  mixed         normal    fresh   LeastQueue     -14.46   1.01  +0.0428    0.0141   0.233     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  mixed         normal    fresh   Random         -97.99   0.07  -0.0083    0.0141  -0.303     小   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
+  mixed         normal    stale   LeastLoad       +0.00   0.00  +0.0000    0.0224   0.000   可忽略   1.0000  0.600  逐位相同(该组合无信号) / 无方向差异
+  mixed         normal    stale   LeastQueue     -31.55   1.33  +0.0269    0.0224   0.085   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
+  mixed         normal    stale   Random         -97.22   0.10  +0.1165    0.0224  -0.122   可忽略   0.0000  0.600  NA更优(p95,全部 cell 显著) / 方向一致
+  mixed         unstable  fresh   LeastLoad       -2.71   1.10  -0.0194    0.6243  -0.103   可忽略   0.0000  0.519  NA更优(p95,全部 cell 显著) / 方向一致
+  mixed         unstable  fresh   LeastQueue     +11.61   4.97  +0.0343    0.6243   0.170     小   0.0000  0.519  NA劣化(p95,全部 cell 显著) / 方向一致
+  mixed         unstable  fresh   Random         -93.74   0.55  -0.0476    0.6243  -0.189     小   0.0000  0.519  NA更优(p95,全部 cell 显著) / 方向一致
+  mixed         unstable  stale   LeastLoad       -2.92   1.82  -0.0107    0.5809  -0.030   可忽略   0.0000  0.519  NA更优(p95,部分 cell 显著) / 方向一致
+  mixed         unstable  stale   LeastQueue      -3.99   3.26  +0.0033    0.5809   0.041   可忽略   0.0000  0.519  NA更优(p95,部分 cell 显著) / 尾部改善/中位数变差
+  mixed         unstable  stale   Random         -92.41   0.59  +0.0876    0.5809   0.007   可忽略   0.0000  0.519  NA更优(p95,全部 cell 显著) / 尾部改善/中位数变差
 
   --- 分类汇总（按 p95 方向）---
-   [NA劣化(p95,全部 cell 显著)] 11 条
-      compute_heavy/degraded/stale vs LeastQueue  Δp95=+36.98% cliffs=+0.053 p_holm=3.569e-20  [方向一致]
-      compute_heavy/unstable/stale vs LeastLoad   Δp95=+3.14% cliffs=+0.089 p_holm=3.441e-26  [方向一致]
-      data_heavy/degraded/fresh vs LeastLoad   Δp95=+12.37% cliffs=+0.055 p_holm=1.796e-28  [方向一致]
-      data_heavy/degraded/fresh vs LeastQueue  Δp95=+145.97% cliffs=+0.132 p_holm=6.265e-189  [方向一致]
-      data_heavy/unstable/fresh vs LeastQueue  Δp95=+24.56% cliffs=+0.187 p_holm=4.129e-134  [方向一致]
-      data_heavy/unstable/stale vs LeastQueue  Δp95=+6.80% cliffs=+0.075 p_holm=1.491e-17  [方向一致]
-      low_latency/unstable/fresh vs LeastLoad   Δp95=+16.54% cliffs=-0.050 p_holm=1.613e-13  [尾部变差/中位数改善]
-      low_latency/unstable/fresh vs LeastQueue  Δp95=+31.10% cliffs=+0.150 p_holm=1.944e-83  [方向一致]
-      low_latency/unstable/stale vs LeastQueue  Δp95=+54.38% cliffs=+0.020 p_holm=1.371e-57  [方向一致]
-      mixed/degraded/fresh vs LeastQueue  Δp95=+104.06% cliffs=+0.186 p_holm=7.068e-284  [方向一致]
-      mixed/unstable/fresh vs LeastQueue  Δp95=+11.93% cliffs=+0.196 p_holm=8.189e-158  [方向一致]
-   [NA劣化(p95,部分 cell 显著)] 5 条
-      data_heavy/degraded/stale vs LeastQueue  Δp95=+97.88% cliffs=-0.071 p_holm=0.07157  [尾部变差/中位数改善]
-      data_heavy/unstable/fresh vs LeastLoad   Δp95=+2.86% cliffs=-0.019 p_holm=0.06921  [尾部变差/中位数改善]
-      low_latency/degraded/fresh vs LeastQueue  Δp95=+83.62% cliffs=-0.049 p_holm=0.02874  [尾部变差/中位数改善]
-      low_latency/unstable/stale vs LeastLoad   Δp95=+30.08% cliffs=+0.013 p_holm=1.922e-10  [方向一致]
-      mixed/degraded/stale vs LeastQueue  Δp95=+68.84% cliffs=-0.041 p_holm=6.284e-05  [尾部变差/中位数改善]
-   [NA更优(p95,全部 cell 显著)] 44 条
-      compute_heavy/degraded/fresh vs LeastLoad   Δp95=-55.11% cliffs=-0.356 p_holm=0  [方向一致]
-      compute_heavy/degraded/fresh vs LeastQueue  Δp95=-20.70% cliffs=-0.201 p_holm=0  [方向一致]
-      compute_heavy/degraded/fresh vs Random      Δp95=-67.37% cliffs=-0.250 p_holm=0  [方向一致]
-      compute_heavy/degraded/stale vs LeastLoad   Δp95=-4.56% cliffs=+0.006 p_holm=2.286e-07  [尾部改善/中位数变差]
-      compute_heavy/degraded/stale vs Random      Δp95=-16.53% cliffs=+0.273 p_holm=3.797e-58  [尾部改善/中位数变差]
-      compute_heavy/normal/fresh vs LeastQueue  Δp95=-15.37% cliffs=+0.150 p_holm=1.31e-124  [尾部改善/中位数变差]
-      compute_heavy/normal/fresh vs Random      Δp95=-98.20% cliffs=-0.356 p_holm=0  [方向一致]
-      compute_heavy/normal/stale vs LeastQueue  Δp95=-26.74% cliffs=+0.065 p_holm=5.911e-07  [尾部改善/中位数变差]
-      compute_heavy/normal/stale vs Random      Δp95=-96.24% cliffs=-0.106 p_holm=0  [方向一致]
-      compute_heavy/unstable/fresh vs LeastLoad   Δp95=-9.77% cliffs=-0.260 p_holm=0  [方向一致]
-      compute_heavy/unstable/fresh vs LeastQueue  Δp95=-25.37% cliffs=+0.085 p_holm=9.293e-15  [尾部改善/中位数变差]
-      compute_heavy/unstable/fresh vs Random      Δp95=-97.89% cliffs=-0.341 p_holm=0  [方向一致]
-      compute_heavy/unstable/stale vs LeastQueue  Δp95=-22.39% cliffs=+0.114 p_holm=1.651e-34  [尾部改善/中位数变差]
-      compute_heavy/unstable/stale vs Random      Δp95=-95.54% cliffs=-0.009 p_holm=1.317e-291  [方向一致]
-      data_heavy/degraded/fresh vs Random      Δp95=-90.29% cliffs=-0.110 p_holm=0  [方向一致]
-      data_heavy/degraded/stale vs Random      Δp95=-90.61% cliffs=-0.114 p_holm=0  [方向一致]
-      data_heavy/normal/fresh vs LeastQueue  Δp95=-16.89% cliffs=+0.177 p_holm=8.555e-126  [尾部改善/中位数变差]
-      data_heavy/normal/fresh vs Random      Δp95=-98.07% cliffs=-0.322 p_holm=0  [方向一致]
-      data_heavy/normal/stale vs LeastQueue  Δp95=-27.32% cliffs=+0.087 p_holm=7.4e-28  [尾部改善/中位数变差]
-      data_heavy/normal/stale vs Random      Δp95=-97.74% cliffs=-0.182 p_holm=0  [方向一致]
-      data_heavy/unstable/fresh vs Random      Δp95=-86.76% cliffs=-0.188 p_holm=0  [方向一致]
-      data_heavy/unstable/stale vs Random      Δp95=-85.87% cliffs=-0.062 p_holm=0  [方向一致]
-      low_latency/degraded/fresh vs LeastLoad   Δp95=-6.34% cliffs=-0.171 p_holm=6.93e-74  [方向一致]
-      low_latency/degraded/fresh vs Random      Δp95=-75.00% cliffs=-0.215 p_holm=0  [方向一致]
-      low_latency/degraded/stale vs LeastLoad   Δp95=-1.31% cliffs=-0.001 p_holm=2.538e-13  [方向一致]
-      low_latency/degraded/stale vs LeastQueue  Δp95=-23.00% cliffs=-0.064 p_holm=1.725e-67  [方向一致]
-      low_latency/degraded/stale vs Random      Δp95=-23.76% cliffs=+0.140 p_holm=1.807e-22  [尾部改善/中位数变差]
-      low_latency/normal/fresh vs LeastQueue  Δp95=-16.39% cliffs=+0.135 p_holm=3.803e-97  [尾部改善/中位数变差]
-      low_latency/normal/fresh vs Random      Δp95=-98.20% cliffs=-0.350 p_holm=0  [方向一致]
-      low_latency/normal/stale vs LeastQueue  Δp95=-7.48% cliffs=+0.016 p_holm=7.047e-24  [尾部改善/中位数变差]
-      low_latency/normal/stale vs Random      Δp95=-82.35% cliffs=+0.058 p_holm=5.182e-120  [尾部改善/中位数变差]
-      low_latency/unstable/fresh vs Random      Δp95=-87.10% cliffs=-0.268 p_holm=0  [方向一致]
-      low_latency/unstable/stale vs Random      Δp95=-41.43% cliffs=+0.202 p_holm=1.199e-08  [尾部改善/中位数变差]
-      mixed/degraded/fresh vs Random      Δp95=-65.55% cliffs=-0.132 p_holm=0  [方向一致]
-      mixed/degraded/stale vs LeastLoad   Δp95=-9.49% cliffs=-0.052 p_holm=1.829e-25  [方向一致]
-      mixed/degraded/stale vs Random      Δp95=-59.84% cliffs=-0.091 p_holm=0  [方向一致]
-      mixed/normal/fresh vs LeastQueue  Δp95=-14.14% cliffs=+0.235 p_holm=3.129e-238  [尾部改善/中位数变差]
-      mixed/normal/fresh vs Random      Δp95=-97.90% cliffs=-0.304 p_holm=0  [方向一致]
-      mixed/normal/stale vs LeastQueue  Δp95=-29.73% cliffs=+0.091 p_holm=1.683e-32  [尾部改善/中位数变差]
-      mixed/normal/stale vs Random      Δp95=-97.08% cliffs=-0.122 p_holm=0  [方向一致]
-      mixed/unstable/fresh vs LeastLoad   Δp95=-3.07% cliffs=-0.110 p_holm=6.531e-54  [方向一致]
-      mixed/unstable/fresh vs Random      Δp95=-92.99% cliffs=-0.183 p_holm=0  [方向一致]
-      mixed/unstable/stale vs LeastLoad   Δp95=-4.27% cliffs=-0.071 p_holm=4.675e-23  [方向一致]
-      mixed/unstable/stale vs Random      Δp95=-91.68% cliffs=+0.009 p_holm=2.434e-234  [尾部改善/中位数变差]
-   [NA更优(p95,部分 cell 显著)] 2 条
-      mixed/degraded/fresh vs LeastLoad   Δp95=-11.40% cliffs=-0.068 p_holm=0.1659  [方向一致]
-      mixed/unstable/stale vs LeastQueue  Δp95=-4.95% cliffs=+0.007 p_holm=4.982e-11  [尾部改善/中位数变差]
+   [NA劣化(p95,全部 cell 显著)] 10 条
+      compute_heavy/degraded/stale vs LeastQueue  Δp95=+37.23% cliffs=+0.053 p_holm=1.785e-20  [方向一致]
+      data_heavy/degraded/fresh vs LeastLoad   Δp95=+13.13% cliffs=+0.053 p_holm=1.076e-28  [方向一致]
+      data_heavy/degraded/fresh vs LeastQueue  Δp95=+148.94% cliffs=+0.133 p_holm=9.11e-194  [方向一致]
+      data_heavy/unstable/fresh vs LeastQueue  Δp95=+28.73% cliffs=+0.183 p_holm=9.041e-130  [方向一致]
+      data_heavy/unstable/stale vs LeastQueue  Δp95=+12.76% cliffs=+0.046 p_holm=1.096e-16  [方向一致]
+      low_latency/unstable/fresh vs LeastLoad   Δp95=+9.70% cliffs=-0.056 p_holm=1.463e-18  [尾部变差/中位数改善]
+      low_latency/unstable/fresh vs LeastQueue  Δp95=+31.75% cliffs=+0.142 p_holm=6.674e-82  [方向一致]
+      low_latency/unstable/stale vs LeastQueue  Δp95=+44.98% cliffs=+0.054 p_holm=4.699e-52  [方向一致]
+      mixed/degraded/fresh vs LeastQueue  Δp95=+98.98% cliffs=+0.178 p_holm=5.676e-266  [方向一致]
+      mixed/unstable/fresh vs LeastQueue  Δp95=+11.61% cliffs=+0.170 p_holm=2.838e-110  [方向一致]
+   [NA劣化(p95,部分 cell 显著)] 6 条
+      compute_heavy/unstable/stale vs LeastLoad   Δp95=+3.02% cliffs=+0.054 p_holm=6.965e-18  [方向一致]
+      data_heavy/degraded/stale vs LeastQueue  Δp95=+98.54% cliffs=-0.071 p_holm=0.04259  [尾部变差/中位数改善]
+      data_heavy/unstable/fresh vs LeastLoad   Δp95=+1.71% cliffs=-0.022 p_holm=0.0001086  [尾部变差/中位数改善]
+      low_latency/degraded/fresh vs LeastQueue  Δp95=+84.27% cliffs=-0.054 p_holm=0.2175  [尾部变差/中位数改善]
+      low_latency/unstable/stale vs LeastLoad   Δp95=+29.59% cliffs=+0.075 p_holm=2.127e-46  [方向一致]
+      mixed/degraded/stale vs LeastQueue  Δp95=+68.54% cliffs=-0.065 p_holm=4.651e-05  [尾部变差/中位数改善]
+   [NA更优(p95,全部 cell 显著)] 38 条
+      compute_heavy/degraded/fresh vs LeastLoad   Δp95=-56.37% cliffs=-0.358 p_holm=0  [方向一致]
+      compute_heavy/degraded/fresh vs LeastQueue  Δp95=-22.77% cliffs=-0.214 p_holm=0  [方向一致]
+      compute_heavy/degraded/fresh vs Random      Δp95=-67.94% cliffs=-0.276 p_holm=0  [方向一致]
+      compute_heavy/degraded/stale vs Random      Δp95=-14.91% cliffs=+0.286 p_holm=8.387e-63  [尾部改善/中位数变差]
+      compute_heavy/normal/fresh vs LeastQueue  Δp95=-15.69% cliffs=+0.146 p_holm=9.007e-118  [尾部改善/中位数变差]
+      compute_heavy/normal/fresh vs Random      Δp95=-98.24% cliffs=-0.343 p_holm=0  [方向一致]
+      compute_heavy/normal/stale vs Random      Δp95=-96.36% cliffs=-0.103 p_holm=0  [方向一致]
+      compute_heavy/unstable/fresh vs LeastLoad   Δp95=-9.70% cliffs=-0.241 p_holm=0  [方向一致]
+      compute_heavy/unstable/fresh vs LeastQueue  Δp95=-24.78% cliffs=+0.081 p_holm=4.647e-15  [尾部改善/中位数变差]
+      compute_heavy/unstable/fresh vs Random      Δp95=-98.00% cliffs=-0.316 p_holm=0  [方向一致]
+      compute_heavy/unstable/stale vs Random      Δp95=-95.84% cliffs=-0.005 p_holm=1.412e-289  [方向一致]
+      data_heavy/degraded/fresh vs Random      Δp95=-90.23% cliffs=-0.116 p_holm=0  [方向一致]
+      data_heavy/degraded/stale vs Random      Δp95=-90.52% cliffs=-0.114 p_holm=0  [方向一致]
+      data_heavy/normal/fresh vs LeastQueue  Δp95=-17.04% cliffs=+0.177 p_holm=4.277e-126  [尾部改善/中位数变差]
+      data_heavy/normal/fresh vs Random      Δp95=-98.14% cliffs=-0.322 p_holm=0  [方向一致]
+      data_heavy/normal/stale vs LeastQueue  Δp95=-26.94% cliffs=+0.094 p_holm=6.946e-33  [尾部改善/中位数变差]
+      data_heavy/normal/stale vs Random      Δp95=-97.82% cliffs=-0.186 p_holm=0  [方向一致]
+      data_heavy/unstable/fresh vs Random      Δp95=-86.75% cliffs=-0.174 p_holm=0  [方向一致]
+      data_heavy/unstable/stale vs Random      Δp95=-86.14% cliffs=-0.019 p_holm=8.973e-270  [方向一致]
+      low_latency/degraded/fresh vs LeastLoad   Δp95=-5.87% cliffs=-0.195 p_holm=8.413e-95  [方向一致]
+      low_latency/degraded/fresh vs Random      Δp95=-74.84% cliffs=-0.223 p_holm=0  [方向一致]
+      low_latency/degraded/stale vs LeastLoad   Δp95=-3.64% cliffs=+0.026 p_holm=5.911e-08  [尾部改善/中位数变差]
+      low_latency/degraded/stale vs Random      Δp95=-22.74% cliffs=+0.173 p_holm=3.357e-11  [尾部改善/中位数变差]
+      low_latency/normal/fresh vs LeastQueue  Δp95=-16.71% cliffs=+0.132 p_holm=1.901e-97  [尾部改善/中位数变差]
+      low_latency/normal/fresh vs Random      Δp95=-98.24% cliffs=-0.341 p_holm=0  [方向一致]
+      low_latency/normal/stale vs LeastQueue  Δp95=-5.38% cliffs=+0.027 p_holm=1.709e-22  [尾部改善/中位数变差]
+      low_latency/normal/stale vs Random      Δp95=-82.47% cliffs=+0.061 p_holm=6.563e-114  [尾部改善/中位数变差]
+      low_latency/unstable/fresh vs Random      Δp95=-85.86% cliffs=-0.249 p_holm=0  [方向一致]
+      mixed/degraded/fresh vs Random      Δp95=-63.05% cliffs=-0.138 p_holm=0  [方向一致]
+      mixed/degraded/stale vs LeastLoad   Δp95=-10.26% cliffs=-0.080 p_holm=9.256e-33  [方向一致]
+      mixed/degraded/stale vs Random      Δp95=-56.70% cliffs=-0.101 p_holm=0  [方向一致]
+      mixed/normal/fresh vs LeastQueue  Δp95=-14.46% cliffs=+0.233 p_holm=1.478e-219  [尾部改善/中位数变差]
+      mixed/normal/fresh vs Random      Δp95=-97.99% cliffs=-0.303 p_holm=0  [方向一致]
+      mixed/normal/stale vs LeastQueue  Δp95=-31.55% cliffs=+0.085 p_holm=4.647e-23  [尾部改善/中位数变差]
+      mixed/normal/stale vs Random      Δp95=-97.22% cliffs=-0.122 p_holm=0  [方向一致]
+      mixed/unstable/fresh vs LeastLoad   Δp95=-2.71% cliffs=-0.103 p_holm=5.52e-41  [方向一致]
+      mixed/unstable/fresh vs Random      Δp95=-93.74% cliffs=-0.189 p_holm=0  [方向一致]
+      mixed/unstable/stale vs Random      Δp95=-92.41% cliffs=+0.007 p_holm=1.217e-234  [尾部改善/中位数变差]
+   [NA更优(p95,部分 cell 显著)] 8 条
+      compute_heavy/degraded/stale vs LeastLoad   Δp95=-5.47% cliffs=-0.002 p_holm=0.01037  [方向一致]
+      compute_heavy/normal/stale vs LeastQueue  Δp95=-26.40% cliffs=+0.078 p_holm=1.526e-11  [尾部改善/中位数变差]
+      compute_heavy/unstable/stale vs LeastQueue  Δp95=-23.67% cliffs=+0.101 p_holm=2.419e-20  [尾部改善/中位数变差]
+      low_latency/degraded/stale vs LeastQueue  Δp95=-20.84% cliffs=+0.011 p_holm=5.607e-08  [尾部改善/中位数变差]
+      low_latency/unstable/stale vs Random      Δp95=-45.97% cliffs=+0.205 p_holm=2.952e-06  [尾部改善/中位数变差]
+      mixed/degraded/fresh vs LeastLoad   Δp95=-11.91% cliffs=-0.064 p_holm=0.1957  [方向一致]
+      mixed/unstable/stale vs LeastLoad   Δp95=-2.92% cliffs=-0.030 p_holm=6.543e-08  [方向一致]
+      mixed/unstable/stale vs LeastQueue  Δp95=-3.99% cliffs=+0.041 p_holm=5.212e-06  [尾部改善/中位数变差]
    [统计显著但效应可忽略(无实质差异)] 2 条
-      data_heavy/degraded/stale vs LeastLoad   Δp95=+0.20% cliffs=-0.044 p_holm=9.464e-09  [尾部变差/中位数改善]
-      data_heavy/unstable/stale vs LeastLoad   Δp95=+0.42% cliffs=+0.009 p_holm=2.348e-15  [方向一致]
+      data_heavy/degraded/stale vs LeastLoad   Δp95=+0.50% cliffs=-0.047 p_holm=5.367e-08  [尾部变差/中位数改善]
+      data_heavy/unstable/stale vs LeastLoad   Δp95=+0.44% cliffs=-0.014 p_holm=1.165e-10  [尾部变差/中位数改善]
    [逐位相同(该组合无信号)] 8 条
       compute_heavy/normal/fresh vs LeastLoad   Δp95=+0.00% cliffs=+0.000 p_holm=1  [无方向差异]
       compute_heavy/normal/stale vs LeastLoad   Δp95=+0.00% cliffs=+0.000 p_holm=1  [无方向差异]
@@ -230,49 +230,51 @@
       mixed/normal/fresh vs LeastLoad   Δp95=+0.00% cliffs=+0.000 p_holm=1  [无方向差异]
       mixed/normal/stale vs LeastLoad   Δp95=+0.00% cliffs=+0.000 p_holm=1  [无方向差异]
 
-  ⚠ 尾部与中位数方向不一致的条目：23
-     compute_heavy/degraded/stale vs LeastLoad: Δp95=-4.56% 但 cliffs=+0.006 （中位数差=+0）→ 尾部改善/中位数变差
-     compute_heavy/degraded/stale vs Random: Δp95=-16.53% 但 cliffs=+0.273 （中位数差=+0.3004）→ 尾部改善/中位数变差
-     compute_heavy/normal/fresh vs LeastQueue: Δp95=-15.37% 但 cliffs=+0.150 （中位数差=+0）→ 尾部改善/中位数变差
-     compute_heavy/normal/stale vs LeastQueue: Δp95=-26.74% 但 cliffs=+0.065 （中位数差=+0）→ 尾部改善/中位数变差
-     compute_heavy/unstable/fresh vs LeastQueue: Δp95=-25.37% 但 cliffs=+0.085 （中位数差=+0）→ 尾部改善/中位数变差
-     compute_heavy/unstable/stale vs LeastQueue: Δp95=-22.39% 但 cliffs=+0.114 （中位数差=+0.04552）→ 尾部改善/中位数变差
-     data_heavy/degraded/stale vs LeastLoad: Δp95=+0.20% 但 cliffs=-0.044 （中位数差=+0）→ 尾部变差/中位数改善
-     data_heavy/degraded/stale vs LeastQueue: Δp95=+97.88% 但 cliffs=-0.071 （中位数差=+0）→ 尾部变差/中位数改善
-     data_heavy/normal/fresh vs LeastQueue: Δp95=-16.89% 但 cliffs=+0.177 （中位数差=+0.001415）→ 尾部改善/中位数变差
-     data_heavy/normal/stale vs LeastQueue: Δp95=-27.32% 但 cliffs=+0.087 （中位数差=+0）→ 尾部改善/中位数变差
-     data_heavy/unstable/fresh vs LeastLoad: Δp95=+2.86% 但 cliffs=-0.019 （中位数差=+0）→ 尾部变差/中位数改善
-     low_latency/degraded/fresh vs LeastQueue: Δp95=+83.62% 但 cliffs=-0.049 （中位数差=+0）→ 尾部变差/中位数改善
-     low_latency/degraded/stale vs Random: Δp95=-23.76% 但 cliffs=+0.140 （中位数差=+0.02736）→ 尾部改善/中位数变差
-     low_latency/normal/fresh vs LeastQueue: Δp95=-16.39% 但 cliffs=+0.135 （中位数差=+0）→ 尾部改善/中位数变差
-     low_latency/normal/stale vs LeastQueue: Δp95=-7.48% 但 cliffs=+0.016 （中位数差=+0）→ 尾部改善/中位数变差
-     low_latency/normal/stale vs Random: Δp95=-82.35% 但 cliffs=+0.058 （中位数差=+0.001148）→ 尾部改善/中位数变差
-     low_latency/unstable/fresh vs LeastLoad: Δp95=+16.54% 但 cliffs=-0.050 （中位数差=+0）→ 尾部变差/中位数改善
-     low_latency/unstable/stale vs Random: Δp95=-41.43% 但 cliffs=+0.202 （中位数差=+0.1133）→ 尾部改善/中位数变差
-     mixed/degraded/stale vs LeastQueue: Δp95=+68.84% 但 cliffs=-0.041 （中位数差=+0）→ 尾部变差/中位数改善
-     mixed/normal/fresh vs LeastQueue: Δp95=-14.14% 但 cliffs=+0.235 （中位数差=+0.0229）→ 尾部改善/中位数变差
-     mixed/normal/stale vs LeastQueue: Δp95=-29.73% 但 cliffs=+0.091 （中位数差=+0）→ 尾部改善/中位数变差
-     mixed/unstable/stale vs LeastQueue: Δp95=-4.95% 但 cliffs=+0.007 （中位数差=+0）→ 尾部改善/中位数变差
-     mixed/unstable/stale vs Random: Δp95=-91.68% 但 cliffs=+0.009 （中位数差=+0）→ 尾部改善/中位数变差
+  ⚠ 尾部与中位数方向不一致的条目：25
+     compute_heavy/degraded/stale vs Random: Δp95=-14.91% 但 cliffs=+0.286 （中位数差=+0.3157）→ 尾部改善/中位数变差
+     compute_heavy/normal/fresh vs LeastQueue: Δp95=-15.69% 但 cliffs=+0.146 （中位数差=+0）→ 尾部改善/中位数变差
+     compute_heavy/normal/stale vs LeastQueue: Δp95=-26.40% 但 cliffs=+0.078 （中位数差=+0）→ 尾部改善/中位数变差
+     compute_heavy/unstable/fresh vs LeastQueue: Δp95=-24.78% 但 cliffs=+0.081 （中位数差=+0）→ 尾部改善/中位数变差
+     compute_heavy/unstable/stale vs LeastQueue: Δp95=-23.67% 但 cliffs=+0.101 （中位数差=+0.02442）→ 尾部改善/中位数变差
+     data_heavy/degraded/stale vs LeastLoad: Δp95=+0.50% 但 cliffs=-0.047 （中位数差=+0）→ 尾部变差/中位数改善
+     data_heavy/degraded/stale vs LeastQueue: Δp95=+98.54% 但 cliffs=-0.071 （中位数差=+0）→ 尾部变差/中位数改善
+     data_heavy/normal/fresh vs LeastQueue: Δp95=-17.04% 但 cliffs=+0.177 （中位数差=+0.002522）→ 尾部改善/中位数变差
+     data_heavy/normal/stale vs LeastQueue: Δp95=-26.94% 但 cliffs=+0.094 （中位数差=+0）→ 尾部改善/中位数变差
+     data_heavy/unstable/fresh vs LeastLoad: Δp95=+1.71% 但 cliffs=-0.022 （中位数差=+0）→ 尾部变差/中位数改善
+     data_heavy/unstable/stale vs LeastLoad: Δp95=+0.44% 但 cliffs=-0.014 （中位数差=+0）→ 尾部变差/中位数改善
+     low_latency/degraded/fresh vs LeastQueue: Δp95=+84.27% 但 cliffs=-0.054 （中位数差=+0）→ 尾部变差/中位数改善
+     low_latency/degraded/stale vs LeastLoad: Δp95=-3.64% 但 cliffs=+0.026 （中位数差=+0）→ 尾部改善/中位数变差
+     low_latency/degraded/stale vs LeastQueue: Δp95=-20.84% 但 cliffs=+0.011 （中位数差=+0）→ 尾部改善/中位数变差
+     low_latency/degraded/stale vs Random: Δp95=-22.74% 但 cliffs=+0.173 （中位数差=+0.04866）→ 尾部改善/中位数变差
+     low_latency/normal/fresh vs LeastQueue: Δp95=-16.71% 但 cliffs=+0.132 （中位数差=+0）→ 尾部改善/中位数变差
+     low_latency/normal/stale vs LeastQueue: Δp95=-5.38% 但 cliffs=+0.027 （中位数差=+0）→ 尾部改善/中位数变差
+     low_latency/normal/stale vs Random: Δp95=-82.47% 但 cliffs=+0.061 （中位数差=+0.001342）→ 尾部改善/中位数变差
+     low_latency/unstable/fresh vs LeastLoad: Δp95=+9.70% 但 cliffs=-0.056 （中位数差=+0）→ 尾部变差/中位数改善
+     low_latency/unstable/stale vs Random: Δp95=-45.97% 但 cliffs=+0.205 （中位数差=+0.1389）→ 尾部改善/中位数变差
+     mixed/degraded/stale vs LeastQueue: Δp95=+68.54% 但 cliffs=-0.065 （中位数差=-7.73e-07）→ 尾部变差/中位数改善
+     mixed/normal/fresh vs LeastQueue: Δp95=-14.46% 但 cliffs=+0.233 （中位数差=+0.02208）→ 尾部改善/中位数变差
+     mixed/normal/stale vs LeastQueue: Δp95=-31.55% 但 cliffs=+0.085 （中位数差=+0）→ 尾部改善/中位数变差
+     mixed/unstable/stale vs LeastQueue: Δp95=-3.99% 但 cliffs=+0.041 （中位数差=+0）→ 尾部改善/中位数变差
+     mixed/unstable/stale vs Random: Δp95=-92.41% 但 cliffs=+0.007 （中位数差=+0）→ 尾部改善/中位数变差
      含义：NetworkAware 用较多请求的轻微退化换取尾部分位的大幅改善（或反之）；两个方向都要写进论文，不能只报一个。
 
   ⚠ NetworkAware 劣化格子数：16
-     compute_heavy/degraded/stale vs LeastQueue: Δp95=+36.98% (cliffs=+0.053, p_holm=3.57e-20)
-     compute_heavy/unstable/stale vs LeastLoad: Δp95=+3.14% (cliffs=+0.089, p_holm=3.44e-26)
-     data_heavy/degraded/fresh vs LeastLoad: Δp95=+12.37% (cliffs=+0.055, p_holm=1.8e-28)
-     data_heavy/degraded/fresh vs LeastQueue: Δp95=+145.97% (cliffs=+0.132, p_holm=6.27e-189)
-     data_heavy/degraded/stale vs LeastQueue: Δp95=+97.88% (cliffs=-0.071, p_holm=0.0716)
-     data_heavy/unstable/fresh vs LeastLoad: Δp95=+2.86% (cliffs=-0.019, p_holm=0.0692)
-     data_heavy/unstable/fresh vs LeastQueue: Δp95=+24.56% (cliffs=+0.187, p_holm=4.13e-134)
-     data_heavy/unstable/stale vs LeastQueue: Δp95=+6.80% (cliffs=+0.075, p_holm=1.49e-17)
-     low_latency/degraded/fresh vs LeastQueue: Δp95=+83.62% (cliffs=-0.049, p_holm=0.0287)
-     low_latency/unstable/fresh vs LeastLoad: Δp95=+16.54% (cliffs=-0.050, p_holm=1.61e-13)
-     low_latency/unstable/fresh vs LeastQueue: Δp95=+31.10% (cliffs=+0.150, p_holm=1.94e-83)
-     low_latency/unstable/stale vs LeastLoad: Δp95=+30.08% (cliffs=+0.013, p_holm=1.92e-10)
-     low_latency/unstable/stale vs LeastQueue: Δp95=+54.38% (cliffs=+0.020, p_holm=1.37e-57)
-     mixed/degraded/fresh vs LeastQueue: Δp95=+104.06% (cliffs=+0.186, p_holm=7.07e-284)
-     mixed/degraded/stale vs LeastQueue: Δp95=+68.84% (cliffs=-0.041, p_holm=6.28e-05)
-     mixed/unstable/fresh vs LeastQueue: Δp95=+11.93% (cliffs=+0.196, p_holm=8.19e-158)
+     compute_heavy/degraded/stale vs LeastQueue: Δp95=+37.23% (cliffs=+0.053, p_holm=1.78e-20)
+     compute_heavy/unstable/stale vs LeastLoad: Δp95=+3.02% (cliffs=+0.054, p_holm=6.96e-18)
+     data_heavy/degraded/fresh vs LeastLoad: Δp95=+13.13% (cliffs=+0.053, p_holm=1.08e-28)
+     data_heavy/degraded/fresh vs LeastQueue: Δp95=+148.94% (cliffs=+0.133, p_holm=9.11e-194)
+     data_heavy/degraded/stale vs LeastQueue: Δp95=+98.54% (cliffs=-0.071, p_holm=0.0426)
+     data_heavy/unstable/fresh vs LeastLoad: Δp95=+1.71% (cliffs=-0.022, p_holm=0.000109)
+     data_heavy/unstable/fresh vs LeastQueue: Δp95=+28.73% (cliffs=+0.183, p_holm=9.04e-130)
+     data_heavy/unstable/stale vs LeastQueue: Δp95=+12.76% (cliffs=+0.046, p_holm=1.1e-16)
+     low_latency/degraded/fresh vs LeastQueue: Δp95=+84.27% (cliffs=-0.054, p_holm=0.217)
+     low_latency/unstable/fresh vs LeastLoad: Δp95=+9.70% (cliffs=-0.056, p_holm=1.46e-18)
+     low_latency/unstable/fresh vs LeastQueue: Δp95=+31.75% (cliffs=+0.142, p_holm=6.67e-82)
+     low_latency/unstable/stale vs LeastLoad: Δp95=+29.59% (cliffs=+0.075, p_holm=2.13e-46)
+     low_latency/unstable/stale vs LeastQueue: Δp95=+44.98% (cliffs=+0.054, p_holm=4.7e-52)
+     mixed/degraded/fresh vs LeastQueue: Δp95=+98.98% (cliffs=+0.178, p_holm=5.68e-266)
+     mixed/degraded/stale vs LeastQueue: Δp95=+68.54% (cliffs=-0.065, p_holm=4.65e-05)
+     mixed/unstable/fresh vs LeastQueue: Δp95=+11.61% (cliffs=+0.170, p_holm=2.84e-110)
   ⚠ 无区分度格子数：8（其中逐位相同 8）
   [图] figures_v2\fig_rq1_dp95_heatmap.png
   [图] figures_v2\fig_rq1_dp95_heatmap_zoom.png
@@ -513,30 +515,30 @@
 
   --- 主矩阵逐格（最关心）---
    workload      network   staleness seeds  p95_min  p95_max     极差%    rho  判定 / 逐位相同的策略对
-   compute_heavy degraded  fresh        5    4.024   26.335  486.20  0.400  有信号
-   data_heavy    degraded  fresh        5   40.700 1752.937 4056.99  0.309  有信号
-   low_latency   degraded  fresh        5    0.912   16.763 1458.89  0.319  有信号
-   mixed         degraded  fresh        5   14.918  195.837  999.20  0.323  有信号
-   compute_heavy normal    fresh        5    3.794  246.657 5871.42  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
-   data_heavy    normal    fresh        5   13.994  868.824 5746.73  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
-   low_latency   normal    fresh        5    0.393   25.134 5901.83  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
-   mixed         normal    fresh        5    6.915  395.769 5619.66  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
-   compute_heavy unstable  fresh        5    4.112  246.654 5409.47  0.600  有信号
-   data_heavy    unstable  fresh        5   16.338  290.645 1346.18  0.463  有信号
-   low_latency   unstable  fresh        5    0.800   14.250 1572.84  0.504  有信号
-   mixed         unstable  fresh        5    9.329  265.813 2339.88  0.519  有信号
-   compute_heavy degraded  stale        5   11.572   26.335  120.42  0.400  有信号
-   data_heavy    degraded  stale        5   40.712 1752.937 4055.75  0.309  有信号
-   low_latency   degraded  stale        5    6.982   16.763  123.14  0.319  有信号
-   mixed         degraded  stale        5   20.478  195.837  775.29  0.323  有信号
-   compute_heavy normal    stale        5    8.369  246.657 2677.71  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
-   data_heavy    normal    stale        5   16.700  868.824 5005.33  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
-   low_latency   normal    stale        5    3.649   25.134  588.76  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
-   mixed         normal    stale        5    9.656  395.769 3871.06  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
-   compute_heavy unstable  stale        5    8.909  246.654 2457.97  0.600  有信号
-   data_heavy    unstable  stale        5   20.450  290.645 1186.63  0.463  有信号
-   low_latency   unstable  stale        5    2.884   14.250  394.07  0.504  有信号
-   mixed         unstable  stale        5   14.973  265.813 1547.00  0.519  有信号
+   compute_heavy degraded  fresh       10    4.024   26.335  486.20  0.400  有信号
+   data_heavy    degraded  fresh       10   40.700 1776.013 4056.99  0.309  有信号
+   low_latency   degraded  fresh       10    0.912   16.763 1458.89  0.319  有信号
+   mixed         degraded  fresh       10   14.918  195.837  999.20  0.323  有信号
+   compute_heavy normal    fresh       10    3.794  256.996 6490.79  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
+   data_heavy    normal    fresh       10   13.994  896.244 6154.57  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
+   low_latency   normal    fresh       10    0.393   26.086 6379.87  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
+   mixed         normal    fresh       10    6.627  410.398 6050.56  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
+   compute_heavy unstable  fresh       10    4.112  256.996 5684.99  0.600  有信号
+   data_heavy    unstable  fresh       10   16.338  322.272 1346.18  0.463  有信号
+   low_latency   unstable  fresh       10    0.524   15.359 2481.01  0.504  有信号
+   mixed         unstable  fresh       10    7.555  278.848 3508.86  0.519  有信号
+   compute_heavy degraded  stale       10   11.378   26.335  120.42  0.400  有信号
+   data_heavy    degraded  stale       10   40.712 1776.013 4055.75  0.309  有信号
+   low_latency   degraded  stale       10    6.982   16.763  123.14  0.319  有信号
+   mixed         degraded  stale       10   20.478  195.837  775.29  0.323  有信号
+   compute_heavy normal    stale       10    8.293  256.996 2921.11  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
+   data_heavy    normal    stale       10   16.358  896.244 5337.30  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
+   low_latency   normal    stale       10    3.649   26.086  594.02  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
+   mixed         normal    stale       10    9.520  410.398 4181.43  0.600  部分退化：NA 与 LeastLoad 逐位相同(网络项无信号) [LeastLoad vs NetworkAware]
+   compute_heavy unstable  stale       10    8.676  256.996 2715.52  0.600  有信号
+   data_heavy    unstable  stale       10   20.450  322.272 1186.63  0.463  有信号
+   low_latency   unstable  stale       10    2.884   15.359  394.07  0.504  有信号
+   mixed         unstable  stale       10   11.646  278.848 2241.25  0.519  有信号
 
    主矩阵已判定 24/24 组合；
      有信号: 16
@@ -808,7 +810,7 @@
 ==============================================================================
 §10 墙钟耗时与每 cell 仿真耗时
 ==============================================================================
-  main         cells= 120 runs=  600 每 cell   7.94 s  每 run 1.587 s  累计   15.9 min
+  main         cells= 240 runs= 1200 每 cell   8.63 s  每 run 1.727 s  累计   34.5 min
   staleness    cells=  96 runs=  480 每 cell   9.40 s  每 run 1.881 s  累计   15.0 min
   datavolume   cells=  48 runs=  240 每 cell   5.35 s  每 run 1.069 s  累计    4.3 min
   convergence  cells=  20 runs=  100 每 cell  12.02 s  每 run 2.404 s  累计    4.0 min
@@ -828,7 +830,7 @@
   baselines    cells=  80 runs=  640 每 cell   4.07 s  每 run 0.509 s  累计    5.4 min
   [表] results\analysis_v2\timing_summary.csv  (18 行)
 
-  合计已观测墙钟 211.9 min，1876 cells / 10256 次仿真
+  合计已观测墙钟 230.6 min，1996 cells / 10856 次仿真
 
 ==============================================================================
 §11 关键发现汇总（全部来自上面的 CSV，未做任何人工挑选）
@@ -836,59 +838,61 @@
 
 [RQ1 收益边界]
   组合×基线条目：共 72；NA 更优 46；NA 劣化 16；无显著差异/相同 8
-  其中尾部与中位数方向不一致 23 条（必须两个方向都报）
-    compute_heavy/degraded/stale vs LeastLoad: Δp95=-4.56% cliffs=+0.006 [尾部改善/中位数变差]
-    compute_heavy/degraded/stale vs Random: Δp95=-16.53% cliffs=+0.273 [尾部改善/中位数变差]
-    compute_heavy/normal/fresh vs LeastQueue: Δp95=-15.37% cliffs=+0.150 [尾部改善/中位数变差]
-    compute_heavy/normal/stale vs LeastQueue: Δp95=-26.74% cliffs=+0.065 [尾部改善/中位数变差]
-    compute_heavy/unstable/fresh vs LeastQueue: Δp95=-25.37% cliffs=+0.085 [尾部改善/中位数变差]
-    compute_heavy/unstable/stale vs LeastQueue: Δp95=-22.39% cliffs=+0.114 [尾部改善/中位数变差]
-    data_heavy/degraded/stale vs LeastLoad: Δp95=+0.20% cliffs=-0.044 [尾部变差/中位数改善]
-    data_heavy/degraded/stale vs LeastQueue: Δp95=+97.88% cliffs=-0.071 [尾部变差/中位数改善]
-    data_heavy/normal/fresh vs LeastQueue: Δp95=-16.89% cliffs=+0.177 [尾部改善/中位数变差]
-    data_heavy/normal/stale vs LeastQueue: Δp95=-27.32% cliffs=+0.087 [尾部改善/中位数变差]
-    data_heavy/unstable/fresh vs LeastLoad: Δp95=+2.86% cliffs=-0.019 [尾部变差/中位数改善]
-    low_latency/degraded/fresh vs LeastQueue: Δp95=+83.62% cliffs=-0.049 [尾部变差/中位数改善]
-    low_latency/degraded/stale vs Random: Δp95=-23.76% cliffs=+0.140 [尾部改善/中位数变差]
-    low_latency/normal/fresh vs LeastQueue: Δp95=-16.39% cliffs=+0.135 [尾部改善/中位数变差]
-    low_latency/normal/stale vs LeastQueue: Δp95=-7.48% cliffs=+0.016 [尾部改善/中位数变差]
-    low_latency/normal/stale vs Random: Δp95=-82.35% cliffs=+0.058 [尾部改善/中位数变差]
-    low_latency/unstable/fresh vs LeastLoad: Δp95=+16.54% cliffs=-0.050 [尾部变差/中位数改善]
-    low_latency/unstable/stale vs Random: Δp95=-41.43% cliffs=+0.202 [尾部改善/中位数变差]
-    mixed/degraded/stale vs LeastQueue: Δp95=+68.84% cliffs=-0.041 [尾部变差/中位数改善]
-    mixed/normal/fresh vs LeastQueue: Δp95=-14.14% cliffs=+0.235 [尾部改善/中位数变差]
-    mixed/normal/stale vs LeastQueue: Δp95=-29.73% cliffs=+0.091 [尾部改善/中位数变差]
-    mixed/unstable/stale vs LeastQueue: Δp95=-4.95% cliffs=+0.007 [尾部改善/中位数变差]
-    mixed/unstable/stale vs Random: Δp95=-91.68% cliffs=+0.009 [尾部改善/中位数变差]
+  其中尾部与中位数方向不一致 25 条（必须两个方向都报）
+    compute_heavy/degraded/stale vs Random: Δp95=-14.91% cliffs=+0.286 [尾部改善/中位数变差]
+    compute_heavy/normal/fresh vs LeastQueue: Δp95=-15.69% cliffs=+0.146 [尾部改善/中位数变差]
+    compute_heavy/normal/stale vs LeastQueue: Δp95=-26.40% cliffs=+0.078 [尾部改善/中位数变差]
+    compute_heavy/unstable/fresh vs LeastQueue: Δp95=-24.78% cliffs=+0.081 [尾部改善/中位数变差]
+    compute_heavy/unstable/stale vs LeastQueue: Δp95=-23.67% cliffs=+0.101 [尾部改善/中位数变差]
+    data_heavy/degraded/stale vs LeastLoad: Δp95=+0.50% cliffs=-0.047 [尾部变差/中位数改善]
+    data_heavy/degraded/stale vs LeastQueue: Δp95=+98.54% cliffs=-0.071 [尾部变差/中位数改善]
+    data_heavy/normal/fresh vs LeastQueue: Δp95=-17.04% cliffs=+0.177 [尾部改善/中位数变差]
+    data_heavy/normal/stale vs LeastQueue: Δp95=-26.94% cliffs=+0.094 [尾部改善/中位数变差]
+    data_heavy/unstable/fresh vs LeastLoad: Δp95=+1.71% cliffs=-0.022 [尾部变差/中位数改善]
+    data_heavy/unstable/stale vs LeastLoad: Δp95=+0.44% cliffs=-0.014 [尾部变差/中位数改善]
+    low_latency/degraded/fresh vs LeastQueue: Δp95=+84.27% cliffs=-0.054 [尾部变差/中位数改善]
+    low_latency/degraded/stale vs LeastLoad: Δp95=-3.64% cliffs=+0.026 [尾部改善/中位数变差]
+    low_latency/degraded/stale vs LeastQueue: Δp95=-20.84% cliffs=+0.011 [尾部改善/中位数变差]
+    low_latency/degraded/stale vs Random: Δp95=-22.74% cliffs=+0.173 [尾部改善/中位数变差]
+    low_latency/normal/fresh vs LeastQueue: Δp95=-16.71% cliffs=+0.132 [尾部改善/中位数变差]
+    low_latency/normal/stale vs LeastQueue: Δp95=-5.38% cliffs=+0.027 [尾部改善/中位数变差]
+    low_latency/normal/stale vs Random: Δp95=-82.47% cliffs=+0.061 [尾部改善/中位数变差]
+    low_latency/unstable/fresh vs LeastLoad: Δp95=+9.70% cliffs=-0.056 [尾部变差/中位数改善]
+    low_latency/unstable/stale vs Random: Δp95=-45.97% cliffs=+0.205 [尾部改善/中位数变差]
+    mixed/degraded/stale vs LeastQueue: Δp95=+68.54% cliffs=-0.065 [尾部变差/中位数改善]
+    mixed/normal/fresh vs LeastQueue: Δp95=-14.46% cliffs=+0.233 [尾部改善/中位数变差]
+    mixed/normal/stale vs LeastQueue: Δp95=-31.55% cliffs=+0.085 [尾部改善/中位数变差]
+    mixed/unstable/stale vs LeastQueue: Δp95=-3.99% cliffs=+0.041 [尾部改善/中位数变差]
+    mixed/unstable/stale vs Random: Δp95=-92.41% cliffs=+0.007 [尾部改善/中位数变差]
   收益最大的 5 条：
-    compute_heavy/normal/fresh vs Random: Δp95=-98.20% (cliffs=-0.356, p_holm=0, net_share=0.0048)
-    low_latency/normal/fresh vs Random: Δp95=-98.20% (cliffs=-0.350, p_holm=0, net_share=0.0125)
-    data_heavy/normal/fresh vs Random: Δp95=-98.07% (cliffs=-0.322, p_holm=0, net_share=0.0182)
-    mixed/normal/fresh vs Random: Δp95=-97.90% (cliffs=-0.304, p_holm=0, net_share=0.0144)
-    compute_heavy/unstable/fresh vs Random: Δp95=-97.89% (cliffs=-0.341, p_holm=0, net_share=0.1711)
+    low_latency/normal/fresh vs Random: Δp95=-98.24% (cliffs=-0.341, p_holm=0, net_share=0.0124)
+    compute_heavy/normal/fresh vs Random: Δp95=-98.24% (cliffs=-0.343, p_holm=0, net_share=0.0048)
+    data_heavy/normal/fresh vs Random: Δp95=-98.14% (cliffs=-0.322, p_holm=0, net_share=0.0180)
+    compute_heavy/unstable/fresh vs Random: Δp95=-98.00% (cliffs=-0.316, p_holm=0, net_share=0.1681)
+    mixed/normal/fresh vs Random: Δp95=-97.99% (cliffs=-0.303, p_holm=0, net_share=0.0141)
   按网络条件平均（Δp95<0 表示整体更优）：
-    degraded   vs LeastLoad    平均Δp95=-9.46%  更优 6/8
-    degraded   vs LeastQueue   平均Δp95=+61.71%  更优 2/8
-    degraded   vs Random       平均Δp95=-61.12%  更优 8/8
+    degraded   vs LeastLoad    平均Δp95=-9.99%  更优 6/8
+    degraded   vs LeastQueue   平均Δp95=+61.61%  更优 2/8
+    degraded   vs Random       平均Δp95=-60.12%  更优 8/8
     normal     vs LeastLoad    平均Δp95=+0.00%  更优 0/8
-    normal     vs LeastQueue   平均Δp95=-19.26%  更优 8/8
-    normal     vs Random       平均Δp95=-95.72%  更优 8/8
-    unstable   vs LeastLoad    平均Δp95=+4.49%  更优 3/8
-    unstable   vs LeastQueue   平均Δp95=+9.51%  更优 3/8
-    unstable   vs Random       平均Δp95=-84.91%  更优 8/8
+    normal     vs LeastQueue   平均Δp95=-19.27%  更优 8/8
+    normal     vs Random       平均Δp95=-95.81%  更优 8/8
+    unstable   vs LeastLoad    平均Δp95=+3.64%  更优 3/8
+    unstable   vs LeastQueue   平均Δp95=+9.67%  更优 3/8
+    unstable   vs Random       平均Δp95=-85.59%  更优 8/8
   按负载类型平均：
-    compute_heavy  vs LeastLoad    平均Δp95=-11.05%
-    compute_heavy  vs LeastQueue   平均Δp95=-12.27%
-    compute_heavy  vs Random       平均Δp95=-78.63%
-    data_heavy     vs LeastLoad    平均Δp95=+2.64%
-    data_heavy     vs LeastQueue   平均Δp95=+38.50%
-    data_heavy     vs Random       平均Δp95=-91.56%
-    low_latency    vs LeastLoad    平均Δp95=+6.50%
-    low_latency    vs LeastQueue   平均Δp95=+20.37%
-    low_latency    vs Random       平均Δp95=-67.97%
-    mixed          vs LeastLoad    平均Δp95=-4.71%
-    mixed          vs LeastQueue   平均Δp95=+22.67%
-    mixed          vs Random       平均Δp95=-84.17%
+    compute_heavy  vs LeastLoad    平均Δp95=-11.42%
+    compute_heavy  vs LeastQueue   平均Δp95=-12.68%
+    compute_heavy  vs Random       平均Δp95=-78.55%
+    data_heavy     vs LeastLoad    平均Δp95=+2.63%
+    data_heavy     vs LeastQueue   平均Δp95=+40.83%
+    data_heavy     vs Random       平均Δp95=-91.60%
+    low_latency    vs LeastLoad    平均Δp95=+4.96%
+    low_latency    vs LeastQueue   平均Δp95=+19.68%
+    low_latency    vs Random       平均Δp95=-68.35%
+    mixed          vs LeastLoad    平均Δp95=-4.63%
+    mixed          vs LeastQueue   平均Δp95=+21.52%
+    mixed          vs Random       平均Δp95=-83.52%
 
 [RQ2 陈旧度]
   degraded   NetworkAware p95: lag0=50.672s → lag60=54.597s (+7.7%)
@@ -922,14 +926,14 @@
 
 [RQ7 退化组合]
   退化/部分退化组合 39 / 358
-    main         compute_heavy normal fresh               p95极差=5871.4208%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
-    main         compute_heavy normal stale               p95极差=2677.7126%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
-    main         data_heavy normal fresh                  p95极差=5746.7276%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
-    main         data_heavy normal stale                  p95极差=5005.3259%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
-    main         low_latency normal fresh                 p95极差=5901.8319%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
-    main         low_latency normal stale                 p95极差=588.7578%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
-    main         mixed normal fresh                       p95极差=5619.6591%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
-    main         mixed normal stale                       p95极差=3871.0564%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
+    main         compute_heavy normal fresh               p95极差=6490.7947%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
+    main         compute_heavy normal stale               p95极差=2921.1144%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
+    main         data_heavy normal fresh                  p95极差=6154.5663%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
+    main         data_heavy normal stale                  p95极差=5337.3004%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
+    main         low_latency normal fresh                 p95极差=6379.8679%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
+    main         low_latency normal stale                 p95极差=594.0169%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
+    main         mixed normal fresh                       p95极差=6050.5579%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
+    main         mixed normal stale                       p95极差=4181.4261%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
     staleness    normal net0                              p95极差=4666.7337%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
     staleness    normal net0.25                           p95极差=4719.2760%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
     staleness    normal net1                              p95极差=4258.8273%  四策略全同=False  逐位相同对=[LeastLoad vs NetworkAware]
@@ -1055,70 +1059,70 @@
 ==============================================================================
   [表] results\analysis_v2\rq14_mechanism_effect.csv  (96 行)
   对比                                负载            网络            Δp95%    ±se  cliffs   显著cell   p_holm中位  判定
-  NetworkAware(v1) vs NetworkAware2 compute_heavy degraded     +74.45   4.90   0.157    5/5    1.32e-216  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 compute_heavy degraded     +64.29   3.56  -0.011    5/5     1.93e-11  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 data_heavy    degraded    +238.18   3.31   0.106    5/5    2.76e-146  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 data_heavy    degraded    +244.28   3.02  -0.098    4/5     3.91e-06  NA劣化(p95,部分 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 low_latency   degraded    +213.69   2.54   0.000    5/5     6.45e-12  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 low_latency   degraded     +17.93   7.75  -0.035    5/5     5.13e-13  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 mixed         degraded    +211.08   3.96   0.216    5/5            0  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 mixed         degraded    +172.82   4.04  -0.042    3/5     1.19e-08  NA劣化(p95,部分 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 compute_heavy normal        -0.07   0.25   0.071    4/5     7.59e-38  统计显著但效应可忽略(无实质差异)
-  NetworkAware(v1) vs NetworkAware2 compute_heavy normal        +0.47   0.18  -0.049    5/5     6.68e-36  统计显著但效应可忽略(无实质差异)
-  NetworkAware(v1) vs NetworkAware2 data_heavy    normal        +0.28   0.44   0.060    4/5     8.25e-15  统计显著但效应可忽略(无实质差异)
-  NetworkAware(v1) vs NetworkAware2 data_heavy    normal        +0.81   0.25   0.009    2/5        0.546  统计显著但效应可忽略(无实质差异)
-  NetworkAware(v1) vs NetworkAware2 low_latency   normal        -0.37   0.66   0.028    4/5     7.03e-12  统计显著但效应可忽略(无实质差异)
-  NetworkAware(v1) vs NetworkAware2 low_latency   normal        +0.29   0.39  -0.032    5/5    1.73e-252  统计显著但效应可忽略(无实质差异)
-  NetworkAware(v1) vs NetworkAware2 mixed         normal        +0.47   0.42   0.000    4/5      0.00705  统计显著但效应可忽略(无实质差异)
-  NetworkAware(v1) vs NetworkAware2 mixed         normal        -0.69   0.70  -0.031    3/5     2.01e-11  统计显著但效应可忽略(无实质差异)
-  NetworkAware(v1) vs NetworkAware2 compute_heavy unstable      +1.57   0.43   0.166    5/5    6.91e-149  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 compute_heavy unstable      -1.95   2.11   0.038    5/5     4.18e-11  NA更优(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 data_heavy    unstable     +38.30   2.54   0.282    5/5            0  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 data_heavy    unstable     +22.06   6.70   0.120    5/5     8.43e-91  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 low_latency   unstable     +35.16  13.00   0.176    5/5    7.07e-141  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 low_latency   unstable      +5.75   3.07  -0.100    5/5    5.21e-156  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 mixed         unstable     +32.90   8.20   0.291    5/5            0  NA劣化(p95,全部 cell 显著)
-  NetworkAware(v1) vs NetworkAware2 mixed         unstable      +5.38   3.17   0.027    3/5     1.91e-14  NA劣化(p95,部分 cell 显著)
-  NetworkAware2 vs 基线               compute_heavy degraded     -74.24   0.63  -0.432    5/5            0  NA更优(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               compute_heavy degraded     -41.87   0.85   0.035    3/5       0.0315  NA更优(p95,部分 cell 显著)
-  NetworkAware2 vs 基线               data_heavy    degraded     -66.74   0.81   0.193    5/5     3.18e-88  NA更优(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               data_heavy    degraded     -70.88   0.44   0.175    5/5     1.89e-76  NA更优(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               low_latency   degraded     -70.14   0.44   0.110    5/5      1.4e-45  NA更优(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               low_latency   degraded     -14.36  12.13  -0.027    4/5     8.97e-56  NA更优(p95,部分 cell 显著)
-  NetworkAware2 vs 基线               mixed         degraded     -71.50   0.65   0.055    5/5     2.91e-05  NA更优(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               mixed         degraded     -66.81   0.60   0.107    5/5     4.35e-14  NA更优(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               compute_heavy normal        +0.08   0.25  -0.071    4/5      3.8e-38  统计显著但效应可忽略(无实质差异)
-  NetworkAware2 vs 基线               compute_heavy normal        -0.47   0.18   0.049    5/5     4.45e-36  统计显著但效应可忽略(无实质差异)
-  NetworkAware2 vs 基线               data_heavy    normal        -0.27   0.43  -0.060    4/5     4.13e-15  统计显著但效应可忽略(无实质差异)
-  NetworkAware2 vs 基线               data_heavy    normal        -0.80   0.25  -0.009    2/5        0.273  统计显著但效应可忽略(无实质差异)
-  NetworkAware2 vs 基线               low_latency   normal        +0.39   0.67  -0.028    5/5     3.51e-12  统计显著但效应可忽略(无实质差异)
-  NetworkAware2 vs 基线               low_latency   normal        -0.28   0.39   0.032    5/5    1.29e-252  统计显著但效应可忽略(无实质差异)
-  NetworkAware2 vs 基线               mixed         normal        -0.46   0.41  -0.000    4/5      0.00352  统计显著但效应可忽略(无实质差异)
-  NetworkAware2 vs 基线               mixed         normal        +0.72   0.72   0.031    3/5     1.01e-11  统计显著但效应可忽略(无实质差异)
-  NetworkAware2 vs 基线               compute_heavy unstable     -11.14   2.35  -0.312    5/5            0  NA更优(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               compute_heavy unstable      +5.14   3.50   0.046    5/5     2.01e-15  NA劣化(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               data_heavy    unstable     -25.54   2.00  -0.237    5/5    1.47e-254  NA更优(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               data_heavy    unstable     -17.27   2.63  -0.109    5/5     3.88e-55  NA更优(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               low_latency   unstable     -11.48   7.17  -0.123    5/5     2.29e-60  NA更优(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               low_latency   unstable     +23.46  25.07   0.054    5/5     2.17e-66  NA劣化(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               mixed         unstable     -26.24   3.46  -0.262    5/5            0  NA更优(p95,全部 cell 显著)
-  NetworkAware2 vs 基线               mixed         unstable      -8.92   2.79  -0.103    4/5     9.71e-51  NA更优(p95,部分 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 compute_heavy degraded     +67.95   4.41   0.153   10/10   2.72e-154  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 compute_heavy degraded     +64.70   1.73  -0.003   10/10    9.97e-12  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 data_heavy    degraded    +234.36   2.16   0.103   10/10   5.35e-135  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 data_heavy    degraded    +241.49   3.10  -0.100    8/10    5.01e-05  NA劣化(p95,部分 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 low_latency   degraded    +213.73   1.93   0.002   10/10    1.65e-07  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 low_latency   degraded     +18.49   5.67   0.103   10/10    4.57e-45  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 mixed         degraded    +202.74   3.80   0.208   10/10           0  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 mixed         degraded    +169.84   3.60  -0.073    7/10     0.00375  NA劣化(p95,部分 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 compute_heavy normal        +0.01   0.21   0.033    8/10    2.92e-13  统计显著但效应可忽略(无实质差异)
+  NetworkAware(v1) vs NetworkAware2 compute_heavy normal        +0.49   0.19  -0.044    9/10    7.17e-27  统计显著但效应可忽略(无实质差异)
+  NetworkAware(v1) vs NetworkAware2 data_heavy    normal        +0.25   0.30   0.051    8/10    4.13e-15  统计显著但效应可忽略(无实质差异)
+  NetworkAware(v1) vs NetworkAware2 data_heavy    normal        +0.66   0.29   0.004    6/10     0.00736  统计显著但效应可忽略(无实质差异)
+  NetworkAware(v1) vs NetworkAware2 low_latency   normal        -0.18   0.35  -0.009    8/10    2.87e-09  统计显著但效应可忽略(无实质差异)
+  NetworkAware(v1) vs NetworkAware2 low_latency   normal        -1.25   1.40  -0.023    8/10    1.53e-88  NA更优(p95,部分 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 mixed         normal        +0.74   0.34   0.035    9/10    1.76e-07  统计显著但效应可忽略(无实质差异)
+  NetworkAware(v1) vs NetworkAware2 mixed         normal        -1.44   0.50  -0.034    7/10    1.01e-11  NA更优(p95,部分 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 compute_heavy unstable      +1.97   0.39   0.160   10/10   1.19e-142  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 compute_heavy unstable      -3.40   1.50   0.030    9/10    2.95e-06  NA更优(p95,部分 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 data_heavy    unstable     +39.47   1.97   0.258   10/10           0  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 data_heavy    unstable     +22.24   3.37   0.087   10/10    2.36e-48  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 low_latency   unstable     +36.33   7.64   0.171   10/10   3.11e-141  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 low_latency   unstable      +6.09   3.81   0.092   10/10    1.16e-86  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 mixed         unstable     +34.10   3.98   0.294   10/10           0  NA劣化(p95,全部 cell 显著)
+  NetworkAware(v1) vs NetworkAware2 mixed         unstable      +7.42   1.87   0.073    8/10       2e-32  NA劣化(p95,部分 cell 显著)
+  NetworkAware2 vs 基线               compute_heavy degraded     -74.02   0.34  -0.426   10/10           0  NA更优(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               compute_heavy degraded     -42.59   0.55   0.033    6/10      0.0172  NA更优(p95,部分 cell 显著)
+  NetworkAware2 vs 基线               data_heavy    degraded     -66.14   0.50   0.190   10/10    1.59e-88  NA更优(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               data_heavy    degraded     -70.55   0.33   0.171   10/10    1.14e-75  NA更优(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               low_latency   degraded     -69.99   0.23   0.109   10/10    1.07e-43  NA更优(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               low_latency   degraded     -16.48   7.36   0.001    9/10     2.5e-48  NA更优(p95,部分 cell 显著)
+  NetworkAware2 vs 基线               mixed         degraded     -70.87   0.50   0.057   10/10    0.000101  NA更优(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               mixed         degraded     -66.73   0.34   0.100   10/10    7.56e-10  NA更优(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               compute_heavy normal        -0.00   0.21  -0.033    8/10    1.46e-13  统计显著但效应可忽略(无实质差异)
+  NetworkAware2 vs 基线               compute_heavy normal        -0.48   0.18   0.044    9/10    4.78e-27  统计显著但效应可忽略(无实质差异)
+  NetworkAware2 vs 基线               data_heavy    normal        -0.24   0.30  -0.051    8/10    2.06e-15  统计显著但效应可忽略(无实质差异)
+  NetworkAware2 vs 基线               data_heavy    normal        -0.65   0.29  -0.004    7/10     0.00368  统计显著但效应可忽略(无实质差异)
+  NetworkAware2 vs 基线               low_latency   normal        +0.19   0.35   0.009    9/10    1.43e-09  统计显著但效应可忽略(无实质差异)
+  NetworkAware2 vs 基线               low_latency   normal        +1.47   1.62   0.023    8/10    7.64e-89  NA劣化(p95,部分 cell 显著)
+  NetworkAware2 vs 基线               mixed         normal        -0.72   0.33  -0.035    9/10    8.82e-08  统计显著但效应可忽略(无实质差异)
+  NetworkAware2 vs 基线               mixed         normal        +1.48   0.51   0.034    7/10    5.03e-12  NA劣化(p95,部分 cell 显著)
+  NetworkAware2 vs 基线               compute_heavy unstable     -11.41   1.54  -0.306   10/10           0  NA更优(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               compute_heavy unstable      +6.63   1.80   0.038    9/10       1e-07  NA劣化(p95,部分 cell 显著)
+  NetworkAware2 vs 基线               data_heavy    unstable     -27.10   1.52  -0.223   10/10   2.98e-236  NA更优(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               data_heavy    unstable     -17.57   1.41  -0.105   10/10    1.94e-55  NA更优(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               low_latency   unstable     -17.48   4.90  -0.116   10/10    1.79e-60  NA更优(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               low_latency   unstable     +21.31  13.37   0.054   10/10    8.29e-38  NA劣化(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               mixed         unstable     -27.00   1.77  -0.264   10/10           0  NA更优(p95,全部 cell 显著)
+  NetworkAware2 vs 基线               mixed         unstable      -9.51   1.67  -0.109    9/10    4.86e-51  NA更优(p95,部分 cell 显著)
   [表] results\analysis_v2\rq14_mechanism_summary.csv  (12 行)
 
   汇总（Δp95 对负载取平均；显著列 = 该组里 Holm 校正后 p<0.05 的 cell 数合计）：
   对比                                基线            网络            Δp95%  cliffs    显著cell数
-  NetworkAware(v1) vs NetworkAware2 NetworkAware2 degraded    +154.59  -0.006         37
-  NetworkAware(v1) vs NetworkAware2 NetworkAware2 normal        +0.15   0.005         31
-  NetworkAware(v1) vs NetworkAware2 NetworkAware2 unstable     +17.39   0.143         38
-  NetworkAware2 vs 基线               LeastLoad     degraded     -59.57   0.081         37
-  NetworkAware2 vs 基线               LeastQueue    degraded     -36.08   0.010         35
-  NetworkAware2 vs 基线               Random        degraded     -78.17  -0.207         38
-  NetworkAware2 vs 基线               LeastLoad     normal        -0.14  -0.005         32
-  NetworkAware2 vs 基线               LeastQueue    normal       -19.38   0.116         40
-  NetworkAware2 vs 基线               Random        normal       -95.73  -0.246         40
-  NetworkAware2 vs 基线               LeastLoad     unstable      -9.00  -0.116         39
-  NetworkAware2 vs 基线               LeastQueue    unstable      -6.58   0.030         36
-  NetworkAware2 vs 基线               Random        unstable     -86.79  -0.152         39
+  NetworkAware(v1) vs NetworkAware2 NetworkAware2 degraded    +151.66   0.053         75
+  NetworkAware(v1) vs NetworkAware2 NetworkAware2 normal        -0.09  -0.002         63
+  NetworkAware(v1) vs NetworkAware2 NetworkAware2 unstable     +18.03   0.126         77
+  NetworkAware2 vs 基线               LeastLoad     degraded     -59.67   0.078         75
+  NetworkAware2 vs 基线               LeastQueue    degraded     -35.41   0.014         68
+  NetworkAware2 vs 基线               Random        degraded     -77.67  -0.215         78
+  NetworkAware2 vs 基线               LeastLoad     normal        +0.13   0.002         65
+  NetworkAware2 vs 基线               LeastQueue    normal       -19.19   0.112         79
+  NetworkAware2 vs 基线               Random        normal       -95.78  -0.247         80
+  NetworkAware2 vs 基线               LeastLoad     unstable     -10.27  -0.113         78
+  NetworkAware2 vs 基线               LeastQueue    unstable      -7.24   0.010         70
+  NetworkAware2 vs 基线               Random        unstable     -87.44  -0.146         77
   [图] figures_v2\fig_rq14_mechanism.png
 
 ==============================================================================

@@ -105,8 +105,8 @@ are swept for freshness; ``Boundary'' = whether the paper characterizes where th
 disappears or reverses; ``Align.'' = whether compute--bandwidth rank agreement is an experimental
 variable.}
 \label{tab:positioning}
-\footnotesize
 \setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lccccc@{}}
 \toprule
 Work & Venue & Serving & Chan. & Bound. & Align. \\
@@ -119,5 +119,6 @@ NetKV \cite{netkv}              & preprint    & yes & 1 & partial & no \\
 Aegis \cite{aegis}              & SIGCOMM'26  & no  & 1 & no     & no \\
 \textbf{this paper}             & ---         & yes & \textbf{2+win.} & \textbf{yes} & \textbf{yes} \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}

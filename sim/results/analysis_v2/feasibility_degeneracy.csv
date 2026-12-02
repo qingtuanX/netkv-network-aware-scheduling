@@ -1,28 +1,28 @@
 ﻿mode,workload,network,staleness,n_cells,n_seeds,n_strategies,p95_min,p95_max,rel_spread_pct,identical_all_metrics,n_cells_bitwise_identical,rho_mean,verdict,data_volume,w_net,n_nodes,target_rho,fallback_staleness,net_profile,window_queue_s,window_network_s,staleness_queue_s,staleness_network_s,align,identical_pairs,NA_eq_LeastLoad,NA_eq_all_naive
-main,compute_heavy,degraded,fresh,5,5,5,4.024472518110227,26.33497653127696,486.20323263309837,False,0.0,0.39952524412926865,有信号,,,,,,,,,,,,,False,False
-main,compute_heavy,degraded,stale,5,5,5,11.572087685432203,26.33497653127696,120.42449439656933,False,0.0,0.39952524412926865,有信号,,,,,,,,,,,,,False,False
-main,compute_heavy,normal,fresh,5,5,5,3.7941949888683695,246.65744688525623,5871.420780273715,False,0.0,0.6000215038649762,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
-main,compute_heavy,normal,stale,5,5,5,8.368634549007886,246.65744688525623,2677.712621726434,False,0.0,0.6000215038649762,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
-main,compute_heavy,unstable,fresh,5,5,5,4.112331179677026,246.6539010256413,5409.465743119686,False,0.0,0.6000215038649762,有信号,,,,,,,,,,,,,False,False
-main,compute_heavy,unstable,stale,5,5,5,8.909012820798795,246.6539010256413,2457.9733517787404,False,0.0,0.6000215038649762,有信号,,,,,,,,,,,,,False,False
-main,data_heavy,degraded,fresh,5,5,5,40.69961420070129,1752.9369783845627,4056.987410950979,False,0.0,0.3085411627819587,有信号,,,,,,,,,,,,,False,False
-main,data_heavy,degraded,stale,5,5,5,40.71177903324419,1752.9369783845627,4055.7452874933942,False,0.0,0.3085411627819587,有信号,,,,,,,,,,,,,False,False
-main,data_heavy,normal,fresh,5,5,5,13.994147735393527,868.8244099134039,5746.727558387818,False,0.0,0.6000215038649779,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
-main,data_heavy,normal,stale,5,5,5,16.700323686708487,868.8244099134039,5005.325863588282,False,0.0,0.6000215038649779,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
-main,data_heavy,unstable,fresh,5,5,5,16.338453591915073,290.6448066290973,1346.182264209563,False,0.0,0.46270843187286603,有信号,,,,,,,,,,,,,False,False
-main,data_heavy,unstable,stale,5,5,5,20.45033350138228,290.6448066290973,1186.6304240023278,False,0.0,0.46270843187286603,有信号,,,,,,,,,,,,,False,False
-main,low_latency,degraded,fresh,5,5,5,0.9121139837062856,16.763385323450617,1458.892201397404,False,0.0,0.31892486131832526,有信号,,,,,,,,,,,,,False,False
-main,low_latency,degraded,stale,5,5,5,6.9815879590853145,16.763385323450617,123.14237336755521,False,0.0,0.31892486131832526,有信号,,,,,,,,,,,,,False,False
-main,low_latency,normal,fresh,5,5,5,0.3927171275905491,25.133791999531944,5901.831877811985,False,0.0,0.6000215038649778,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
-main,low_latency,normal,stale,5,5,5,3.649148105390995,25.133791999531944,588.7577942479519,False,0.0,0.6000215038649778,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
-main,low_latency,unstable,fresh,5,5,5,0.7999612959316014,14.25008469091124,1572.8361245245583,False,0.0,0.5042432260183297,有信号,,,,,,,,,,,,,False,False
-main,low_latency,unstable,stale,5,5,5,2.8842112078043227,14.25008469091124,394.0721626887883,False,0.0,0.5042432260183297,有信号,,,,,,,,,,,,,False,False
-main,mixed,degraded,fresh,5,5,5,14.917803238793018,195.83716876103887,999.2025150625853,False,0.0,0.32250596119302233,有信号,,,,,,,,,,,,,False,False
-main,mixed,degraded,stale,5,5,5,20.478196143323338,195.83716876103887,775.2886545691139,False,0.0,0.32250596119302233,有信号,,,,,,,,,,,,,False,False
-main,mixed,normal,fresh,5,5,5,6.915499862330135,395.768793476676,5619.6590968259425,False,0.0,0.6000215038649773,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
-main,mixed,normal,stale,5,5,5,9.655764316556626,395.768793476676,3871.056378721979,False,0.0,0.6000215038649773,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
-main,mixed,unstable,fresh,5,5,5,9.329070255590072,265.813282393245,2339.875112307112,False,0.0,0.5185676255171215,有信号,,,,,,,,,,,,,False,False
-main,mixed,unstable,stale,5,5,5,14.973208839228455,265.813282393245,1546.9961245372367,False,0.0,0.5185676255171215,有信号,,,,,,,,,,,,,False,False
+main,compute_heavy,degraded,fresh,10,10,5,4.024472518110227,26.33497653127696,486.20323263309837,False,0.0,0.39998250783217865,有信号,,,,,,,,,,,,,False,False
+main,compute_heavy,degraded,stale,10,10,5,11.378021172503178,26.33497653127696,120.42449439656933,False,0.0,0.39998250783217865,有信号,,,,,,,,,,,,,False,False
+main,compute_heavy,normal,fresh,10,10,5,3.7941949888683695,256.99582043042363,6490.794683511341,False,0.0,0.600021104495733,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
+main,compute_heavy,normal,stale,10,10,5,8.292651766723045,256.99582043042363,2921.1144050527896,False,0.0,0.600021104495733,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
+main,compute_heavy,unstable,fresh,10,10,5,4.112331179677026,256.99640327400977,5684.986529393489,False,0.0,0.600021104495733,有信号,,,,,,,,,,,,,False,False
+main,compute_heavy,unstable,stale,10,10,5,8.676456841513785,256.99640327400977,2715.522629588397,False,0.0,0.600021104495733,有信号,,,,,,,,,,,,,False,False
+main,data_heavy,degraded,fresh,10,10,5,40.69961420070129,1776.0129411462572,4056.987410950979,False,0.0,0.30854293767274393,有信号,,,,,,,,,,,,,False,False
+main,data_heavy,degraded,stale,10,10,5,40.71177903324419,1776.0129411462572,4055.7452874933942,False,0.0,0.30854293767274393,有信号,,,,,,,,,,,,,False,False
+main,data_heavy,normal,fresh,10,10,5,13.994147735393527,896.2442865407644,6154.566269011539,False,0.0,0.6000211044957324,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
+main,data_heavy,normal,stale,10,10,5,16.357760505747844,896.2442865407644,5337.300366982183,False,0.0,0.6000211044957324,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
+main,data_heavy,unstable,fresh,10,10,5,16.338453591915073,322.2721785773286,1346.182264209563,False,0.0,0.46271604491075097,有信号,,,,,,,,,,,,,False,False
+main,data_heavy,unstable,stale,10,10,5,20.450333501382282,322.2721785773286,1186.6304240023278,False,0.0,0.46271604491075097,有信号,,,,,,,,,,,,,False,False
+main,low_latency,degraded,fresh,10,10,5,0.9121139837062856,16.763385323450617,1458.892201397404,False,0.0,0.31895569821650804,有信号,,,,,,,,,,,,,False,False
+main,low_latency,degraded,stale,10,10,5,6.9815879590853145,16.763385323450617,123.14237336755521,False,0.0,0.31895569821650804,有信号,,,,,,,,,,,,,False,False
+main,low_latency,normal,fresh,10,10,5,0.39271712759054916,26.08589819399975,6379.867872652785,False,0.0,0.600021104495733,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
+main,low_latency,normal,stale,10,10,5,3.649148105390995,26.08589819399975,594.0169349363376,False,0.0,0.600021104495733,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
+main,low_latency,unstable,fresh,10,10,5,0.5235256156879762,15.359013063712936,2481.0057086669867,False,0.0,0.5043670870858054,有信号,,,,,,,,,,,,,False,False
+main,low_latency,unstable,stale,10,10,5,2.8842112078043227,15.359013063712936,394.0721626887883,False,0.0,0.5043670870858054,有信号,,,,,,,,,,,,,False,False
+main,mixed,degraded,fresh,10,10,5,14.917803238793018,195.83716876103892,999.2025150625855,False,0.0,0.32262170080332,有信号,,,,,,,,,,,,,False,False
+main,mixed,degraded,stale,10,10,5,20.478196143323338,195.83716876103892,775.288654569114,False,0.0,0.32262170080332,有信号,,,,,,,,,,,,,False,False
+main,mixed,normal,fresh,10,10,5,6.6270057029203535,410.3980983206049,6050.557895194676,False,0.0,0.600021104495733,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
+main,mixed,normal,stale,10,10,5,9.520141410680063,410.3980983206049,4181.426135316753,False,0.0,0.600021104495733,部分退化：NA 与 LeastLoad 逐位相同(网络项无信号),,,,,,,,,,,,LeastLoad vs NetworkAware,True,False
+main,mixed,unstable,fresh,10,10,5,7.555208832821099,278.84754122329883,3508.864376839477,False,0.0,0.5190310974330541,有信号,,,,,,,,,,,,,False,False
+main,mixed,unstable,stale,10,10,5,11.64581072242186,278.84754122329883,2241.247394984353,False,0.0,0.5190310974330541,有信号,,,,,,,,,,,,,False,False
 staleness,,degraded,net0,3,3,5,14.917803238793018,195.83716876103887,999.2025150625853,False,0.0,0.3223111884066801,有信号,,,,,,,,,,,,,False,False
 staleness,,degraded,net0.25,3,3,5,15.34355388248041,195.83716876103887,970.8318305333867,False,0.0,0.3223111884066801,有信号,,,,,,,,,,,,,False,False
 staleness,,degraded,net1,3,3,5,17.559404353238357,195.83716876103887,904.0249249258703,False,0.0,0.3223111884066801,有信号,,,,,,,,,,,,,False,False

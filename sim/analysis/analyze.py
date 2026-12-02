@@ -82,7 +82,7 @@ METRIC_COLS = ["n_requests", "sojourn_mean", "sojourn_p50", "sojourn_p95",
                "sojourn_p99", "sojourn_max", "wait_mean", "wait_p95", "net_mean",
                "net_share", "slo_miss_rate", "throughput_qps", "node_utilization"]
 
-RUN_RE_TMPL = r"^{mode}_(\d{{8}}T\d{{6}}Z)_{kind}\.(csv|json)$"
+RUN_RE_TMPL = r"^{mode}_(\d{{8}}T\d{{4,6}}Z)_{kind}\.(csv|json)$"
 
 
 # --------------------------------------------------------------------------

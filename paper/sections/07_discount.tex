@@ -31,7 +31,7 @@ Values in parentheses are medians, given only where the trace batches' per-seed 
 \label{tab:discount}
 \small
 \setlength{\tabcolsep}{5pt}
-\resizebox{\linewidth}{!}{%
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}llrrrrr@{}}
 \toprule
 Source & Cell & full trust & per-channel & term-split & uniform & hard \\
@@ -81,8 +81,8 @@ single-seed artifact that a mean-only table would have promoted to a finding.
 workloads $\times$ 2 network conditions). ``Better than both'' counts conditions where the rule
 beats \emph{both} full trust and no trust. No rule dominates.}
 \label{tab:verdict}
-\footnotesize
 \setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lrrrrr@{}}
 \toprule
 Source & Rule & beats both & loses both & beats full & loses full \\
@@ -102,7 +102,8 @@ Source & Rule & beats both & loses both & beats full & loses full \\
                            & uniform     & 10 & 4 & 10 & 13 \\
                            & hard        & 7 & 3 & 8 & 14 \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 
 \subsection{When is discounting actually needed?}
@@ -119,8 +120,8 @@ exactly the regime that the two-channel expiry model of \S\ref{sec:rq2} predicts
 \caption{Seeds (of 10) in which full trust beats the network-blind baseline. The only regime
 where full trust is unreliable is a stale queue on a volatile network.}
 \label{tab:seedcount}
-\footnotesize
 \setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}llrrr@{}}
 \toprule
 Queue / link age & Source & mixed / deg. & mixed / unst. & d-heavy / unst. \\
@@ -133,7 +134,8 @@ $5/0$\,s  & Synthetic & 10 & 6  & 10 \\
 $5/0$\,s  & Azure     & 10 & 4  & 4  \\
 $5/0$\,s  & BurstGPT  & 8  & 7  & 5  \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 
 \subsection{Parameter sensitivity}
@@ -161,8 +163,8 @@ individually, which is what one wants from constants that are supposed to be rea
 unmodified rule, with 95\% CI over 12 conditions; ``flips'' counts conditions where the
 sign of ``rule vs.\ full trust'' changes).}
 \label{tab:ablation}
-\footnotesize
 \setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
 Variant & Synthetic & Azure & BurstGPT & flips (max) \\
@@ -174,7 +176,8 @@ $\tau_n: 60\rightarrow120$\,s & $-1.2\pm1.8$ & $-0.7\pm0.8$ & $-0.8\pm1.1$ & 2/1
 floor: $0.7\rightarrow0.5$ & $0.0\pm0.0$ & $0.0\pm0.0$ & $0.0\pm0.0$ & 0/12 \\
 floor: $0.7\rightarrow0.9$ & $-1.6\pm1.9$ & $-0.8\pm0.9$ & $-0.9\pm1.2$ & 2/12 \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 
 \subsection{What we could not explain}

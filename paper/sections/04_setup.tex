@@ -49,6 +49,7 @@ shift; ``Fano'' the variance-to-mean ratio of per-second counts. A stationary Po
 would show CV $\approx 0$, AC $\approx 0$ and Fano $\approx 1$.}
 \label{tab:loads}
 \small
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}llcccc@{}}
 \toprule
 Source & Workload & CV(1s) & AC(1s) & Rate chg. & Fano \\
@@ -60,7 +61,8 @@ Source & Workload & CV(1s) & AC(1s) & Rate chg. & Fano \\
 \multirow{2}{*}{BurstGPT}  & mixed      & 1.30 & 0.73 & 0.43 & 302 \\
                            & data-heavy & 2.11 & 0.55 & 0.99 & 939 \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 
 \subsection{Load calibration}

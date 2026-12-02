@@ -1,28 +1,56 @@
-# 在「论文」目录下 git init 时使用本文件。
-#
-# 文献 PDF（约 90 MB）和 文献.zip 不进版本库：
-#   - git 不适合存放大二进制文件；
-#   - MANIFEST.md 和 07-数据集与trace/README.md 已记录来源/许可/URL，
-#     需要原文时按 URL 重新下载即可。
-# 如果确实要版本化文献，请改用 git-lfs，而不是直接把 PDF 塞进对象库。
-文献/
-文献.zip
+# =============================================================================
+# Public Artifact & Reproducibility Repository (.gitignore)
+# Keep: simulator code, experiment/analysis scripts, configs, exported CSV/JSON
+#       results & manifests, and documentation needed to reproduce all figures.
+# Exclude: raw multi-hundred-MB public traces, copyrighted PDFs, private drafts,
+#          MCP toolkits/venvs, local archives, and Office temp files.
+# =============================================================================
 
-# 仿真代码有自己的 .gitignore，这里只兜底
-sim/.venv/
+# Raw public traces (re-download via URLs in README.md)
 sim/data/raw/*
 !sim/data/raw/.gitkeep
+
+# Virtual environments, caches, and logs
+sim/.venv/
+.venv/
 __pycache__/
 *.pyc
-
-# --- 2026-10-15 修订：实验产物与图改为入库 ----------------------------------
-# 缘由：私有仓库兼作离线备份，论文里每个数字都要能追溯到源文件。
-# 2026-09-23 的“结果与图不进库、只放证据清单”口径作废；ARTIFACTS.csv 仍保留。
-# 仍需排除：trace 原始数据（GB 级，见上）、虚拟环境、文献 PDF。
-# GitHub 单文件硬上限 100 MB：下述大压缩包只在本地保留、不进库。
-数据与实验结果_20261012.zip
-
+*.pyo
 sim/._logs/
 sim/results/_interrupted*/
 *.failed_*
+
+# Copyrighted reference PDFs & literature libraries
+文献/
+文献.zip
+04_参考文献库/
+
+# Local private drafts, submission packages, backups, and Chinese working notes
+01_项目文档与汇报/
+02_论文稿件_Word与双语/
+03_图表素材/
+05_历史备份归档/
+ComputerNetworks_Submission/
+目录索引_README.md
+
+# Local MCP servers, agent skills, and daily tools
+MCP/
+.agents/
+.kimi-code/
 tools/arxiv_daily/briefs/
+
+# Large local archives & Office lock/temp files
+*.zip
+~$*.docx
+~$*.xlsx
+~$*.pptx
+数据与实验结果_20261012.zip
+
+# LaTeX build temporary files & thumbnails
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.abs
+paper/thumbnails/
